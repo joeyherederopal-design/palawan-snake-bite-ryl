@@ -26,7 +26,7 @@ function chips(numbers, dials) {
 
 /* ---------------- First Aid wizard ---------------- */
 async function renderAid() {
-  const data = await (await fetch('data/aid_steps.json')).json();
+  const data = await (await fetch('aid_steps.json')).json();
   $('#aid-steps').innerHTML = data.steps.map((s, i) => `
     <div class="step-card" data-step="${esc(s.id)}">
       <div class="step-head">
@@ -150,7 +150,7 @@ function renderDirectory(filter = '') {
 
 /* ---------------- Hospitals ---------------- */
 async function renderHospitals() {
-  const data = await (await fetch('data/hospitals.json')).json();
+  const data = await (await fetch('hospitals.json')).json();
   $('#hospital-list').innerHTML = data.hospitals.map(h => `
     <div class="hosp-card">
       <div class="hosp-name">${esc(h.name)}</div>
@@ -168,7 +168,8 @@ async function renderHospitals() {
 /* ---------------- Boot ---------------- */
 let dir = null;
 (async function init() {
-  dir = await (await fetch('data/emergency_contacts.json')).json();
+  dir = await (await fetch('emergency_contacts.json')).json();
+  snakes = (await (await fetch('palawan_snakes.json')).json()).snakes || [];
   await Promise.all([renderAid(), renderHospitals()]);
   renderSnakes();
   renderDirectory();

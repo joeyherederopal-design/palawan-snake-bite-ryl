@@ -1,18 +1,19 @@
 /* Service worker — offline-first (works with zero connectivity, like SnakeBite911) */
-const CACHE = 'palawan-ryl-v1';
+const CACHE = 'palawan-ryl-v2';
 const ASSETS = [
   './',
   'index.html',
   'styles.css',
   'app.js',
   'manifest.json',
-  'icons/icon-192.png',
-  'icons/icon-512.png',
-  'data/aid_steps.json',
-  'data/emergency_contacts.json',
-  'data/hospitals.json',
-  'data/hotlines.json',
-  'data/palawan_snakes.json'
+  'icon-192.png',
+  'icon-512.png',
+  'cobra-logo.png',
+  'aid_steps.json',
+  'emergency_contacts.json',
+  'hospitals.json',
+  'hotlines.json',
+  'palawan_snakes.json'
 ];
 
 self.addEventListener('install', (e) => {
