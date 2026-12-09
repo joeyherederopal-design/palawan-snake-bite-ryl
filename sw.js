@@ -1,5 +1,5 @@
 /* Service worker — offline-first (works with zero connectivity, like SnakeBite911) */
-const CACHE = 'palawan-ryl-v2';
+const CACHE = 'palawan-ryl-v3';
 const ASSETS = [
   './',
   'index.html',

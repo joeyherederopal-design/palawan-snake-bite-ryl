@@ -10,6 +10,7 @@ function go(name) {
   document.querySelectorAll('.nav-btn').forEach(b =>
     b.classList.toggle('active', b.dataset.go === name));
   window.scrollTo({ top: 0 });
+  if (name === 'hospitals') maybeInitMap();
 }
 document.querySelectorAll('[data-go]').forEach(el =>
   el.addEventListener('click', () => go(el.dataset.go)));
@@ -152,6 +153,7 @@ function renderDirectory(filter = '') {
 /* ---------------- Hospitals ---------------- */
 async function renderHospitals() {
   const data = await (await fetch('hospitals.json')).json();
+  hospitalsData = data.hospitals;
   $('#hospital-list').innerHTML = data.hospitals.map(h => `
     <div class="hosp-card">
       <div class="hosp-name">${esc(h.name)}</div>
@@ -185,3 +187,151 @@ let dir = null;
     navigator.serviceWorker.register('sw.js').catch(() => {});
   }
 })();
+
+/* ---------------- Quick hotline strip (Directory) ---------------- */
+let hospitalsData = [];
+const ESSENTIAL = [
+  ['911', '911', 'Emergency'],
+  ['Sagip Palawan', '165', 'PDRRMO rescue'],
+  ['Red Cross', '143', 'Ambulance'],
+  ['Police', '116', 'PNP'],
+  ['Fire', '160', 'BFP'],
+  ['ONP', '169', 'Hospital'],
+  ['Poison Ctr', '+63285241078', '24/7 advice'],
+];
+
+function renderHotlineStrip() {
+  const strip = $('#hotline-strip');
+  if (!strip) return;
+  strip.innerHTML = ESSENTIAL.map(([label, dial, sub]) => `
+    <a class="hotline-chip" href="tel:${dial}">
+      <strong>${esc(label)}</strong><small>${esc(sub)}</small>
+    </a>`).join('');
+}
+
+/* ---------------- Search dropdowns (tap-to-call) ---------------- */
+function ddRow(title, sub, dial) {
+  return `<a class="dd-item" href="tel:${telHref(dial || '165')}">
+    <span class="dd-text"><strong>${esc(title)}</strong><small>${esc(sub || '')}</small></span>
+    <span class="dd-call">📞 Call</span></a>`;
+}
+
+function setupSearchDropdowns() {
+  const dInput = $('#dir-search'), dDd = $('#dir-dropdown');
+  if (dInput && dDd) {
+    const show = () => {
+      const q = dInput.value.trim().toLowerCase();
+      if (!q) { dDd.hidden = true; return; }
+      const out = [];
+      for (const o of (dir && dir.provinceWide ? dir.provinceWide : []).concat(dir && dir.puertoPrincesaCity ? dir.puertoPrincesaCity : [])) {
+        if (((o.office || '') + ' ' + (o.numbers || []).join(' ')).toLowerCase().includes(q))
+          out.push(ddRow(o.office, (o.numbers || []).join(' · '), (o.dial && o.dial[0]) || (o.numbers || [])[0]));
+      }
+      for (const m of (dir && dir.municipalities ? dir.municipalities : [])) {
+        const hay = [m.name, ...(m.mdrrmo || []), ...(m.hospital || []), ...(m.rhu || []),
+          ...(m.pnp || []), ...(m.bfp || [])].join(' ').toLowerCase();
+        if (hay.includes(q)) {
+          const first = (m.mdrrmo && m.mdrrmo[0]) || (m.hospital && m.hospital[0]) ||
+            (m.rhu && m.rhu[0]) || (m.bfp && m.bfp[0]) || null;
+          out.push(ddRow(m.name, first ? 'Rescue/hospital: ' + first : 'no local number — call 911 / Sagip 165', first || '165'));
+        }
+      }
+      dDd.innerHTML = out.slice(0, 8).join('') || '<div class="dd-empty">No matches</div>';
+      dDd.hidden = out.length === 0;
+    };
+    dInput.addEventListener('input', show);
+    dInput.addEventListener('focus', show);
+    document.addEventListener('click', e => {
+      if (!dDd.contains(e.target) && e.target !== dInput) dDd.hidden = true;
+    });
+  }
+  const sInput = $('#snake-search'), sDd = $('#snake-dropdown');
+  if (sInput && sDd) {
+    const show = () => {
+      const q = sInput.value.trim().toLowerCase();
+      if (!q) { sDd.hidden = true; return; }
+      const out = snakes
+        .filter(s => [s.title, s.scientificName, s.group, s.venom, s.alsoKnownAs].join(' ').toLowerCase().includes(q))
+        .slice(0, 8)
+        .map(s => `<button class="dd-item" data-pick="${esc(s.title)}">
+          <span class="dd-text"><strong>${esc(s.title)}</strong><small>${esc(s.scientificName)}</small></span>
+          <span class="dd-call">View →</span></button>`);
+      sDd.innerHTML = out.join('') || '<div class="dd-empty">No matches</div>';
+      sDd.hidden = out.length === 0;
+    };
+    sInput.addEventListener('input', show);
+    sInput.addEventListener('focus', show);
+    sDd.addEventListener('click', e => {
+      const b = e.target.closest('[data-pick]');
+      if (!b) return;
+      sInput.value = b.dataset.pick;
+      renderSnakes(b.dataset.pick);
+      sDd.hidden = true;
+    });
+    document.addEventListener('click', e => {
+      if (!sDd.contains(e.target) && e.target !== sInput) sDd.hidden = true;
+    });
+  }
+}
+
+/* ---------------- Facility map (user location + tap-to-call balloons) ---------------- */
+let mapInited = false;
+function haversineKm(a, b, c, d) {
+  const R = 6371, t = Math.PI / 180;
+  const x = (c - a) * t, y = (d - b) * t;
+  const h = Math.sin(x / 2) ** 2 + Math.cos(a * t) * Math.cos(c * t) * Math.sin(y / 2) ** 2;
+  return 2 * R * Math.asin(Math.sqrt(h));
+}
+
+function maybeInitMap() {
+  if (mapInited) return;
+  mapInited = true;
+  const wrap = $('#map-wrap');
+  if (!window.L || !wrap) {
+    if (wrap) wrap.innerHTML =
+      '<p class="muted">The interactive map needs an internet connection. The facility list below works offline.</p>';
+    return;
+  }
+  const pts = (hospitalsData || []).filter(h => h.lat && h.lng);
+  const map = L.map('facility-map').setView([10.2, 118.9], 8);
+  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    maxZoom: 17, attribution: '&copy; OpenStreetMap contributors'
+  }).addTo(map);
+  const markers = [];
+  pts.forEach(h => {
+    const call = h.phone
+      ? `<a class="map-call" href="tel:${telHref(h.phone)}">📞 Call ${esc(h.phone)}</a><br>`
+      : '<em>Phone to verify</em><br>';
+    const m = L.marker([h.lat, h.lng]).addTo(map).bindPopup(
+      `<b>${esc(h.name)}</b><br>${esc(h.municipality || '')}${h.level ? ' · ' + esc(h.level) : ''}<br>` +
+      call +
+      `<a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${h.lat},${h.lng}">📍 Directions</a>`);
+    markers.push({ h, m });
+  });
+  if (pts.length) map.fitBounds(L.featureGroup(markers.map(x => x.m)).getBounds().pad(0.15));
+  const banner = $('#nearest-banner');
+  if (navigator.geolocation && banner) {
+    navigator.geolocation.getCurrentPosition(pos => {
+      const ulat = pos.coords.latitude, ulng = pos.coords.longitude;
+      L.circleMarker([ulat, ulng], { radius: 8, color: '#1a73e8', fillColor: '#4285F4', fillOpacity: .9 })
+        .addTo(map).bindPopup('<b>You are here</b>').openPopup();
+      let best = null;
+      markers.forEach(x => {
+        x.dist = haversineKm(ulat, ulng, x.h.lat, x.h.lng);
+        if (!best || x.dist < best.dist) best = x;
+      });
+      if (best) {
+        banner.innerHTML = `🏥 Nearest: <strong>${esc(best.h.name)}</strong> — ${best.dist.toFixed(1)} km` +
+          (best.h.phone ? ` <a class="chip" href="tel:${telHref(best.h.phone)}">📞 Call now</a>` : '');
+        banner.hidden = false;
+        map.setView([ulat, ulng], 9);
+      }
+    }, () => {
+      banner.innerHTML = '📍 Location unavailable — tap any map balloon to view and call a facility.';
+      banner.hidden = false;
+    }, { timeout: 8000, enableHighAccuracy: true });
+  }
+}
+
+renderHotlineStrip();
+setupSearchDropdowns();

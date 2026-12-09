@@ -244,3 +244,46 @@ body {
   border: 1px solid rgba(0, 0, 0, .12);
 }
 .brand-tag { font-size: 11px; color: var(--muted); letter-spacing: .3px; }
+
+/* ---------- Quick hotline strip ---------- */
+.hotline-strip {
+  display: flex; gap: 8px; overflow-x: auto;
+  padding: 2px 2px 12px; -webkit-overflow-scrolling: touch;
+}
+.hotline-chip {
+  flex: 0 0 auto; background: var(--danger); color: #fff;
+  border-radius: 12px; padding: 8px 13px; text-decoration: none; text-align: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, .12);
+}
+.hotline-chip strong { display: block; font-size: 13px; letter-spacing: .2px; }
+.hotline-chip small { opacity: .9; font-size: 9.5px; }
+.hotline-chip:nth-child(2) { background: var(--forest); }
+
+/* ---------- Search dropdowns ---------- */
+.search-dropdown {
+  background: var(--card); border: 1px solid #ddd; border-radius: 12px;
+  margin: -6px 0 12px; box-shadow: 0 10px 24px rgba(0, 0, 0, .14);
+  overflow: hidden; position: relative; z-index: 5;
+}
+.dd-item {
+  display: flex; justify-content: space-between; align-items: center; gap: 10px;
+  width: 100%; padding: 10px 13px; border: 0; background: none;
+  text-align: left; text-decoration: none; color: var(--ink); cursor: pointer;
+  border-bottom: 1px solid #eee; font-family: inherit;
+}
+.dd-item:last-child { border-bottom: 0; }
+.dd-item:active { background: #F0EBE0; }
+.dd-text { display: flex; flex-direction: column; min-width: 0; }
+.dd-text strong { font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.dd-text small { color: var(--muted); font-size: 11px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.dd-call { color: var(--forest); font-weight: 750; font-size: 12px; white-space: nowrap; }
+.dd-empty { padding: 10px 13px; color: var(--muted); font-size: 12px; }
+
+/* ---------- Facility map ---------- */
+#facility-map { height: 320px; border-radius: 12px; z-index: 1; }
+#nearest-banner {
+  margin: 10px 0 4px; background: var(--amber-bg); border-radius: 10px;
+  padding: 10px 12px; font-size: 13px; display: flex; gap: 8px;
+  align-items: center; flex-wrap: wrap;
+}
+.map-call { color: var(--danger); font-weight: 700; text-decoration: none; }

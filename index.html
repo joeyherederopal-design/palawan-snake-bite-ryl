@@ -9,6 +9,7 @@
   <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png" />
   <link rel="apple-touch-icon" href="icon-192.png" />
   <title>Snake Bite Palawan: Report Your Local Snake Bite Experience</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -70,6 +71,7 @@
     <h2 class="screen-title">Snakes of Palawan</h2>
     <p class="screen-sub">35 taxa from the SAKA Mountaineering photo catalog. Medically significant species are marked.</p>
     <input id="snake-search" class="search" type="search" placeholder="Search name, group, habitat…" />
+    <div id="snake-dropdown" class="search-dropdown" hidden></div>
     <div id="snake-cards"></div>
   </main>
 
@@ -77,7 +79,9 @@
     <h2 class="screen-title">Emergency Directory</h2>
     <p class="screen-sub">For snakebite: call your <strong>MDRRMO rescue first</strong>, then get to the
     nearest hospital. BFP/PNP are backup contacts.</p>
+    <div id="hotline-strip" class="hotline-strip"></div>
     <input id="dir-search" class="search" type="search" placeholder="Search municipality or office…" />
+    <div id="dir-dropdown" class="search-dropdown" hidden></div>
     <div id="dir-sections"></div>
     <p class="disclaimer">Sources: Provincial Government of Palawan, City Government of Puerto Princesa,
     LGU websites, BFP pages. Compiled 2026-12-07 — reconfirm with Sagip Palawan (PDRRMO, 165) when in doubt.</p>
@@ -87,6 +91,10 @@
     <h2 class="screen-title">Hospitals &amp; Facilities</h2>
     <p class="screen-sub">Every municipality's nearest care. <strong>None stock antivenom</strong> —
     hospitals stabilise and refer.</p>
+    <div id="map-wrap">
+      <div id="facility-map"></div>
+      <div id="nearest-banner" hidden></div>
+    </div>
     <div id="hospital-list"></div>
   </main>
 
