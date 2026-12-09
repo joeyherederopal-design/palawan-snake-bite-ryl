@@ -1,0 +1,241 @@
+:root {
+  --forest: #2E5D34;
+  --forest-dark: #234A28;
+  --danger: #B3261E;
+  --amber: #E8A317;
+  --amber-bg: #FFF3D6;
+  --cream: #FAF7F0;
+  --ink: #212121;
+  --muted: #616161;
+  --card: #FFFFFF;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: var(--cream);
+  color: var(--ink);
+  padding-bottom: 76px; /* room for bottom nav */
+}
+
+/* ---------- App bar ---------- */
+.app-bar {
+  position: sticky; top: 0; z-index: 20;
+  background: var(--forest); color: #fff;
+  padding: 14px 16px 10px;
+  display: flex; flex-direction: column; gap: 2px;
+}
+.app-bar h1 { font-size: 18px; font-weight: 700; }
+.app-bar-sub { font-size: 11px; opacity: .85; }
+
+/* ---------- Screens ---------- */
+.screen { display: none; padding: 14px 14px 24px; max-width: 560px; margin: 0 auto; }
+.screen.active { display: block; }
+.screen-title { font-size: 18px; color: var(--forest); margin: 6px 0 4px; }
+.screen-title.danger-title { color: var(--danger); margin-top: 20px; }
+.screen-sub { font-size: 12.5px; color: var(--muted); margin-bottom: 12px; }
+
+/* ---------- Emergency screen ---------- */
+.call-hero {
+  width: 100%; border: 0; cursor: pointer;
+  background: var(--danger); color: #fff;
+  border-radius: 16px; padding: 22px 18px;
+  display: flex; align-items: center; gap: 16px;
+  box-shadow: 0 6px 18px rgba(179, 38, 30, .35);
+}
+.call-hero-icon { font-size: 42px; }
+.call-hero-text { display: flex; flex-direction: column; text-align: left; }
+.call-hero-text strong { font-size: 24px; letter-spacing: .3px; }
+.call-hero-text small { opacity: .9; font-size: 13px; }
+
+.banner-urgent {
+  margin: 12px 0;
+  background: var(--amber);
+  color: #3A2C00;
+  border-radius: 12px;
+  padding: 12px 14px;
+  font-weight: 800; font-size: 13.5px;
+  letter-spacing: .3px;
+}
+
+.alert-card {
+  background: var(--card);
+  border-left: 6px solid var(--danger);
+  border-radius: 12px;
+  padding: 14px;
+  font-size: 13.5px; line-height: 1.55;
+  box-shadow: 0 1px 4px rgba(0,0,0,.08);
+}
+.alert-card strong { color: var(--danger); }
+
+.tile-grid {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 14px 0;
+}
+.tile {
+  background: var(--card); border: 1px solid #E4DED2;
+  border-radius: 14px; padding: 16px 12px;
+  font-size: 13.5px; font-weight: 700; color: var(--forest-dark);
+  cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 8px;
+}
+.tile:active { background: #F0EBE0; }
+.tile-icon { font-size: 26px; }
+
+.info-block {
+  background: var(--card); border-radius: 12px; padding: 14px;
+  font-size: 13.5px; line-height: 1.55;
+}
+.info-block h2 { font-size: 15px; color: var(--forest); margin-bottom: 6px; }
+.info-block p + p { margin-top: 8px; }
+.muted { color: var(--muted); }
+
+.disclaimer {
+  margin-top: 16px; font-size: 11px; color: var(--muted); line-height: 1.5;
+  text-align: center;
+}
+
+/* ---------- Aid steps ---------- */
+.step-card {
+  background: var(--card); border-radius: 12px; padding: 12px 14px;
+  margin-bottom: 10px; cursor: pointer;
+  border-left: 6px solid var(--forest);
+  box-shadow: 0 1px 3px rgba(0,0,0,.07);
+}
+.step-card.done { opacity: .55; border-left-color: var(--amber); }
+.step-head { display: flex; gap: 10px; align-items: baseline; }
+.step-num {
+  background: var(--forest); color: #fff; border-radius: 50%;
+  width: 26px; height: 26px; flex: 0 0 26px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 13px; font-weight: 800;
+}
+.step-card.done .step-num { background: var(--amber); color: #3A2C00; }
+.step-title { font-weight: 750; font-size: 14px; }
+.step-sub { font-size: 12.5px; font-weight: 700; color: var(--danger); margin: 4px 0 4px 36px; }
+.step-desc { font-size: 12.5px; color: var(--ink); line-height: 1.55; margin-left: 36px; }
+.step-action {
+  display: inline-block; margin: 8px 0 0 36px;
+  background: var(--danger); color: #fff; border: 0; border-radius: 20px;
+  padding: 8px 16px; font-size: 13px; font-weight: 700; cursor: pointer;
+  text-decoration: none;
+}
+
+.avoid-list { display: flex; flex-direction: column; gap: 8px; }
+.avoid-item {
+  background: #FDECEA; border-left: 6px solid var(--danger);
+  border-radius: 10px; padding: 10px 12px; font-size: 13px; line-height: 1.5;
+}
+
+/* ---------- Snakes ---------- */
+.search {
+  width: 100%; padding: 11px 13px; border-radius: 12px;
+  border: 1.5px solid #D8D2C4; font-size: 14px; margin-bottom: 12px;
+  background: var(--card);
+}
+.search:focus { outline: 2px solid var(--forest); border-color: var(--forest); }
+
+.snake-card {
+  background: var(--card); border-radius: 14px; margin-bottom: 10px;
+  overflow: hidden; box-shadow: 0 1px 3px rgba(0,0,0,.08);
+}
+.snake-head {
+  padding: 12px 14px; cursor: pointer;
+  display: flex; justify-content: space-between; align-items: center; gap: 10px;
+}
+.snake-title { font-size: 14.5px; font-weight: 750; }
+.snake-sci { font-style: italic; font-size: 12.5px; color: var(--muted); }
+.badge {
+  font-size: 10px; font-weight: 800; padding: 4px 8px; border-radius: 20px;
+  white-space: nowrap;
+}
+.badge.med { background: var(--danger); color: #fff; }
+.badge.nonmed { background: #E3EFE4; color: var(--forest-dark); }
+.badge.unknown { background: #EEE; color: var(--muted); }
+.snake-body { display: none; padding: 0 14px 14px; font-size: 13px; line-height: 1.6; }
+.snake-card.open .snake-body { display: block; }
+.snake-body dt { font-weight: 800; color: var(--forest-dark); margin-top: 8px; font-size: 11.5px; text-transform: uppercase; letter-spacing: .4px; }
+.snake-body dd { margin: 2px 0 0; }
+.fast-fact {
+  background: var(--amber-bg); border-radius: 8px; padding: 8px 10px;
+  margin-top: 10px; font-size: 12.5px;
+}
+
+/* ---------- Directory ---------- */
+.office-card, .muni-card {
+  background: var(--card); border-radius: 12px; margin-bottom: 10px;
+  box-shadow: 0 1px 3px rgba(0,0,0,.07); overflow: hidden;
+}
+.office-body { padding: 12px 14px; }
+.office-name { font-weight: 750; font-size: 13.5px; }
+.muni-head {
+  padding: 12px 14px; font-weight: 750; font-size: 14px; cursor: pointer;
+  display: flex; justify-content: space-between; align-items: center;
+}
+.muni-body { display: none; padding: 0 14px 12px; }
+.muni-card.open .muni-body { display: block; }
+.row-label {
+  font-size: 11px; font-weight: 800; letter-spacing: .5px; text-transform: uppercase;
+  color: var(--forest-dark); margin: 10px 0 4px;
+}
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip {
+  display: inline-block; background: var(--forest); color: #fff;
+  border-radius: 20px; padding: 7px 13px; font-size: 13px; font-weight: 650;
+  text-decoration: none;
+}
+.chip:active { background: var(--forest-dark); }
+.row-note { font-size: 11px; color: var(--muted); margin-top: 4px; line-height: 1.45; }
+.section-head {
+  font-size: 15px; font-weight: 800; color: var(--forest);
+  margin: 18px 0 8px;
+}
+.verified-tag { font-size: 10px; font-weight: 800; color: var(--forest); }
+.unverified-tag { font-size: 10px; font-weight: 800; color: var(--amber); }
+
+/* ---------- Hospitals ---------- */
+.hosp-card {
+  background: var(--card); border-radius: 12px; padding: 12px 14px;
+  margin-bottom: 10px; box-shadow: 0 1px 3px rgba(0,0,0,.07);
+}
+.hosp-name { font-weight: 750; font-size: 14px; }
+.hosp-meta { font-size: 12px; color: var(--muted); margin: 3px 0 8px; }
+.hosp-badges { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
+.badge.level { background: var(--forest); color: #fff; }
+.badge.noav { background: var(--danger); color: #fff; }
+.hosp-note { font-size: 11.5px; color: var(--muted); line-height: 1.5; margin-top: 6px; }
+
+/* ---------- Bottom nav ---------- */
+.bottom-nav {
+  position: fixed; bottom: 0; left: 0; right: 0; z-index: 30;
+  background: var(--forest);
+  display: flex; justify-content: space-around;
+  padding: 6px 4px calc(6px + env(safe-area-inset-bottom));
+}
+.nav-btn {
+  background: none; border: 0; color: rgba(255,255,255,.75);
+  font-size: 17px; cursor: pointer;
+  display: flex; flex-direction: column; align-items: center; gap: 2px;
+  padding: 4px 6px; border-radius: 10px;
+}
+.nav-btn span { font-size: 9.5px; font-weight: 700; letter-spacing: .2px; }
+.nav-btn.active { color: #fff; background: rgba(255,255,255,.14); }
+
+@media (min-width: 700px) {
+  body { padding-bottom: 0; }
+  .bottom-nav { max-width: 560px; left: 50%; transform: translateX(-50%); border-radius: 14px 14px 0 0; }
+}
+
+/* ---------- Brand footnote (pagong) ---------- */
+.bar-icon {
+  width: 26px; height: 26px; border-radius: 50%;
+  vertical-align: -6px; margin-right: 4px;
+}
+.brand-foot {
+  display: flex; flex-direction: column; align-items: center;
+  gap: 6px; padding: 22px 0 10px;
+}
+.brand-logo {
+  width: 52px; height: 52px; border-radius: 50%;
+  border: 1px solid rgba(0, 0, 0, .12);
+}
+.brand-tag { font-size: 11px; color: var(--muted); letter-spacing: .3px; }

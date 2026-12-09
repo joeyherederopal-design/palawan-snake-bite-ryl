@@ -1,0 +1,90 @@
+{
+  "reviewStatus": "DRAFT — must be reviewed by PhiTonS / physician before release. Educational first aid only; not a substitute for professional care.",
+  "avoid": {
+    "title": "What to AVOID",
+    "subTitle": "Key actions that make things worse",
+    "items": [
+      "Tourniquets",
+      "Cutting, sucking, or squeezing the bite",
+      "Ice or cold packs on the wound",
+      "Aspirin, ibuprofen (Advil/Motrin) and other NSAIDs",
+      "Electric shock of any kind",
+      "Herbal preparations, oil, saliva or 'stone' on the wound",
+      "Delaying the trip to the hospital to visit an albularyo / faith healer",
+      "Catching or killing the snake (take a photo from a safe distance instead)"
+    ],
+    "nextButtonTitle": "Got it — what should I do?"
+  },
+  "steps": [
+    {
+      "id": "step_1",
+      "title": "Step 1",
+      "subTitle": "Call 911 and go to the hospital — NOW",
+      "description": "Snakebite is a medical emergency. In the Philippines the median trip to a hospital takes about 4 hours — those hours decide the outcome. Call 911 and move to the nearest emergency room immediately.",
+      "actionType": "call911",
+      "actionTitle": "Call 911",
+      "actionIcon": "phone"
+    },
+    {
+      "id": "step_2",
+      "title": "Step 2",
+      "subTitle": "Time is tissue — keep the victim calm and still",
+      "description": "Panic and movement speed up the venom. Keep the victim lying down and calm. Splint the bitten limb and keep it at about heart level. Remove rings, watches, bracelets and tight clothing before swelling starts.",
+      "actionType": "info"
+    },
+    {
+      "id": "step_3",
+      "title": "Step 3",
+      "subTitle": "Venom in the eyes? Rinse for 15–20 minutes",
+      "description": "The Palawan spitting cobra can spray venom at the eyes. Irrigate immediately with clean water or saline for 15–20 minutes. Do not rub the eyes. Even if it feels better afterwards, get checked — untreated eye exposure can cause lasting damage.",
+      "actionType": "info",
+      "highlight": true
+    },
+    {
+      "id": "step_4",
+      "title": "Step 4",
+      "subTitle": "Watch their breathing",
+      "description": "Cobra and sea krait venom can paralyse the breathing muscles within hours, even if the bite looks small at first. Keep the airway open (recovery position if drowsy), stay with the victim, and be ready to assist breathing until help arrives.",
+      "actionType": "info",
+      "highlight": true
+    },
+    {
+      "id": "step_5",
+      "title": "Step 5",
+      "subTitle": "Photograph the bite every 15 minutes",
+      "description": "Take a photo of the bite zone and any spreading redness or swelling every 15 minutes until you reach the hospital. Photos of the snake (from a safe distance) help doctors identify what bit you — in the Philippines only about 1 in 40 cases gets a confirmed ID otherwise.",
+      "actionType": "venomTracker",
+      "actionTitle": "Start Venom Tracker"
+    },
+    {
+      "id": "step_6",
+      "title": "Step 6",
+      "subTitle": "What NOT to give",
+      "description": "No food, alcohol, or aspirin/ibuprofen/steroids. If the victim is drowsy, nothing by mouth at all. Note the time of the bite and any symptoms as they appear.",
+      "actionType": "info"
+    },
+    {
+      "id": "step_7",
+      "title": "Step 7",
+      "subTitle": "Call the Poison Center while travelling",
+      "description": "The UP-PGH National Poison Management and Control Center gives free 24/7 advice on snakebite for the whole country. Call them while you travel to the hospital.",
+      "actionType": "callPoisonControl",
+      "actionTitle": "Call Poison Center"
+    },
+    {
+      "id": "step_8",
+      "title": "Step 8",
+      "subTitle": "What to know about antivenom in Palawan",
+      "description": "There is currently NO antivenom stocked in Palawan. Hospitals stabilise the patient — airway support, fluids, wound care — and arrange transfer if needed. Do not chase antivenom across provinces on your own; call 911 and let the doctors coordinate. With correct first aid and fast transport, most victims survive.",
+      "actionType": "info",
+      "highlight": true
+    },
+    {
+      "id": "step_9",
+      "title": "Step 9",
+      "subTitle": "After the ER — keep your follow-up",
+      "description": "Pit viper bites can worsen over hours to days (swelling, bleeding problems). Return if symptoms change, and bring your photo timeline to every visit. Ask the hospital to contact the Poison Center and RITM for guidance.",
+      "actionType": "info"
+    }
+  ]
+}

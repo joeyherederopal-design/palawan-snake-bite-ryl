@@ -1,0 +1,48 @@
+{
+  "reviewStatus": "Numbers marked verified=true were checked on 2026-12-07. TODO rows must be confirmed with PHO Palawan / DRRMO before publishing.",
+  "verified": [
+    {
+      "id": "emergency_911",
+      "label": "Emergency (police / fire / medical)",
+      "number": "911",
+      "dial": "911",
+      "note": "Unified National Emergency Hotline — 24/7, free, nationwide",
+      "verified": true
+    },
+    {
+      "id": "red_cross",
+      "label": "Philippine Red Cross (ambulance)",
+      "number": "143",
+      "dial": "143",
+      "note": "Ambulance and emergency response",
+      "verified": true
+    },
+    {
+      "id": "poison_center",
+      "label": "UP-PGH National Poison Management and Control Center",
+      "number": "+63 2 8524 1078",
+      "dial": "+63285241078",
+      "note": "24/7 snakebite and poisoning advice — call while travelling to the hospital",
+      "verified": true
+    },
+    {
+      "id": "doh_1555",
+      "label": "DOH health concerns hotline",
+      "number": "1555",
+      "dial": "1555",
+      "note": "Health information (for emergencies, call 911)",
+      "verified": true
+    }
+  ],
+  "toVerify": [
+    {
+      "id": "drrmo_ppc",
+      "label": "Puerto Princesa City DRRMO",
+      "number": "0965-314-8399",
+      "dial": "09653148399",
+      "note": "Community listings agree — confirm with city hall before publishing",
+      "verified": false
+    }
+  ],
+  "verifiedNote": "pcg_palawan, Sagip Palawan (PDRRMO 165) and pho_palawan were confirmed on 2026-12-07 (palawan.gov.ph/emergency, puertoprincesa.ph) and are now in emergency_contacts.json (provinceWide)."
+}

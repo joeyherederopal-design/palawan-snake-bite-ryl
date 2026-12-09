@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#2E5D34" />
+  <meta name="description" content="Palawan Snake First Aid — offline-first snakebite first aid, species guide, and emergency directory for Palawan, Philippines." />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png" />
+  <link rel="apple-touch-icon" href="icons/icon-192.png" />
+  <title>Palawan Snake Bite: Report Your Local Experience on Snakes (RYL)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="app-bar">
+    <h1><img src="icons/icon-192.png" alt="" class="bar-icon" /> SNAKE BITE · RYL</h1>
+    <span class="app-bar-sub">Report Your Local Experience on Snakes · Palawan</span>
+  </header>
+
+  <main id="screen-emergency" class="screen active">
+    <button class="call-hero" onclick="location.href='tel:911'">
+      <span class="call-hero-icon">📞</span>
+      <span class="call-hero-text">
+        <strong>Call for help</strong>
+        <small>Tap to call 911</small>
+      </span>
+    </button>
+
+    <div class="banner-urgent">⚠️ SNAKEBITE IS TIME-CRITICAL — GET TO A HOSPITAL NOW</div>
+
+    <div class="alert-card">
+      <strong>NO ANTIVENOM IS AVAILABLE IN PALAWAN.</strong>
+      Hospitals stabilise the patient — airway support (intubation if needed),
+      fluids, wound care. Fast transport saves lives. Do not wait for swelling.
+    </div>
+
+    <div class="tile-grid">
+      <button class="tile" data-go="aid"><span class="tile-icon">🩹</span>First Aid Wizard</button>
+      <button class="tile" data-go="directory"><span class="tile-icon">📞</span>Emergency Directory</button>
+      <button class="tile" data-go="snakes"><span class="tile-icon">🐍</span>Snakes of Palawan</button>
+      <button class="tile" data-go="hospitals"><span class="tile-icon">🏥</span>Hospitals &amp; Facilities</button>
+    </div>
+
+    <section class="info-block">
+      <h2>Snakebite is time-critical</h2>
+      <p>In the Philippines, the median trip to a hospital is about <strong>4 hours</strong> —
+      and those hours decide survival and disability. Keep the patient still and calm,
+      remove rings/watches, and move toward care <em>before</em> symptoms worsen.</p>
+      <p class="muted">If a town has no numbers listed: call <strong>911</strong> or
+      <strong>Sagip Palawan 165</strong> (PDRRMO rescue).</p>
+    </section>
+
+    <p class="disclaimer">Quick-reference tool — not a substitute for professional medical care.
+    Content under review with SAKA Mountaineering, PHO Palawan, and PhiTonS.</p>
+  </main>
+
+  <main id="screen-aid" class="screen">
+    <h2 class="screen-title">First Aid Wizard</h2>
+    <p class="screen-sub">Do these steps in order. Tap a step to mark it done.</p>
+    <div id="aid-steps"></div>
+    <h2 class="screen-title danger-title">🚫 What NOT to do</h2>
+    <div id="aid-avoid" class="avoid-list"></div>
+  </main>
+
+  <main id="screen-snakes" class="screen">
+    <h2 class="screen-title">Snakes of Palawan</h2>
+    <p class="screen-sub">35 taxa from the SAKA Mountaineering photo catalog. Medically significant species are marked.</p>
+    <input id="snake-search" class="search" type="search" placeholder="Search name, group, habitat…" />
+    <div id="snake-cards"></div>
+  </main>
+
+  <main id="screen-directory" class="screen">
+    <h2 class="screen-title">Emergency Directory</h2>
+    <p class="screen-sub">For snakebite: call your <strong>MDRRMO rescue first</strong>, then get to the
+    nearest hospital. BFP/PNP are backup contacts.</p>
+    <input id="dir-search" class="search" type="search" placeholder="Search municipality or office…" />
+    <div id="dir-sections"></div>
+    <p class="disclaimer">Sources: Provincial Government of Palawan, City Government of Puerto Princesa,
+    LGU websites, BFP pages. Compiled 2026-12-07 — reconfirm with Sagip Palawan (PDRRMO, 165) when in doubt.</p>
+  </main>
+
+  <main id="screen-hospitals" class="screen">
+    <h2 class="screen-title">Hospitals &amp; Facilities</h2>
+    <p class="screen-sub">Every municipality's nearest care. <strong>None stock antivenom</strong> —
+    hospitals stabilise and refer.</p>
+    <div id="hospital-list"></div>
+  </main>
+
+  <footer class="brand-foot">
+    <img src="brand/pagong.png" alt="-=pagong=- logo" class="brand-logo" onerror="this.remove()" />
+    <div class="brand-tag">by <strong>-=pagong=-</strong></div>
+  </footer>
+
+  <nav class="bottom-nav">
+    <button class="nav-btn active" data-go="emergency">🆘<span>Emergency</span></button>
+    <button class="nav-btn" data-go="aid">🩹<span>First Aid</span></button>
+    <button class="nav-btn" data-go="snakes">🐍<span>Snakes</span></button>
+    <button class="nav-btn" data-go="directory">📞<span>Directory</span></button>
+    <button class="nav-btn" data-go="hospitals">🏥<span>Hospitals</span></button>
+  </nav>
+
+  <script src="app.js"></script>
+</body>
+</html>
