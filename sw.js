@@ -1,10 +1,11 @@
 /* Service worker — offline-first (works with zero connectivity, like SnakeBite911) */
-const CACHE = 'palawan-ryl-v3';
+const CACHE = 'palawan-ryl-v5';
 const ASSETS = [
   './',
   'index.html',
   'styles.css',
   'app.js',
+  'report.js',
   'manifest.json',
   'icon-192.png',
   'icon-512.png',

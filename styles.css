@@ -287,3 +287,47 @@ body {
   align-items: center; flex-wrap: wrap;
 }
 .map-call { color: var(--danger); font-weight: 700; text-decoration: none; }
+
+/* ---------- Field report forms ---------- */
+.report-form h3 {
+  margin: 18px 0 8px; font-size: 13px; letter-spacing: .3px;
+  color: var(--forest); text-transform: uppercase;
+}
+.report-form label { display: block; margin: 10px 0 0; font-size: 12px; font-weight: 650; }
+.report-form input[type="text"], .report-form input[type="number"],
+.report-form input[type="date"], .report-form input[type="time"],
+.report-form select, .report-form textarea {
+  width: 100%; margin-top: 5px; padding: 11px 12px; font-size: 15px;
+  border: 1px solid #ddd; border-radius: 10px; background: var(--card); color: var(--ink);
+}
+.row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; align-items: start; }
+.pill-row { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 12px; }
+.pill, .check {
+  display: inline-flex; align-items: center; gap: 6px;
+  background: var(--card); border: 1px solid #ddd; border-radius: 999px;
+  padding: 7px 11px; font-size: 12px; font-weight: 650; cursor: pointer;
+}
+.check { border-radius: 8px; }
+.check.warn { background: var(--amber-bg); border-color: var(--amber); }
+.check-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 7px; margin-top: 8px; }
+.pill input, .check input { accent-color: var(--forest); }
+.photo-label input[type="file"] { margin-top: 6px; font-size: 12px; }
+.photo-preview { width: 100%; max-width: 320px; border-radius: 12px; margin-top: 10px; }
+.choice-cards { display: grid; gap: 12px; margin: 14px 0; }
+.choice-card {
+  display: flex; flex-direction: column; gap: 4px; text-align: left;
+  background: var(--card); border: 1px solid #ddd; border-radius: 14px; padding: 16px;
+}
+.choice-card:active { background: var(--amber-bg); }
+.choice-emoji { font-size: 28px; }
+.choice-card small { color: var(--muted); font-size: 12px; }
+.success-box {
+  background: var(--amber-bg); border-radius: 14px; padding: 16px; margin-top: 16px;
+}
+.export-row { display: flex; gap: 8px; margin: 12px 0; }
+.report-card { margin-top: 12px; }
+.chip-alt { background: var(--card); color: var(--danger); border-color: var(--danger); }
+.tiny { font-size: 11px; }
+/* 6-tab bottom nav */
+.bottom-nav .nav-btn { font-size: 9px; padding: 6px 1px; }
+.bottom-nav { gap: 1px; }

@@ -64,3 +64,12 @@ All content lives in five root-level JSON files — edit on github.com (✏️) 
 
 **Disclaimer:** Quick-reference tool — not a substitute for professional
 medical care. Content is under review (SAKA → PHO → PhiTonS) before release.
+
+## 📝 Field Reports (research data collection)
+
+The Report tab collects **snakebite incident** and **snake sighting** reports (date, GPS,
+municipality, species, symptoms, first aid, treatment, outcome, photo) — the epidemiological
+data DOH currently lacks for Palawan. Reports are stored **on the device only** (localStorage)
+until the user taps **Share** (Web Share → email/cloud/Messenger as JSON) or **Download**
+(JSON / CSV). Photos are downscaled to ≤1024px JPEG. Nothing is uploaded automatically.
+Wire to a Google Form / PhiTonS endpoint later — the export schema (`exportVersion: 1`) is ready.

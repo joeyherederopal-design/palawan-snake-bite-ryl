@@ -44,6 +44,7 @@
       <button class="tile" data-go="directory"><span class="tile-icon">📞</span>Emergency Directory</button>
       <button class="tile" data-go="snakes"><span class="tile-icon">🐍</span>Snakes of Palawan</button>
       <button class="tile" data-go="hospitals"><span class="tile-icon">🏥</span>Hospitals &amp; Facilities</button>
+      <button class="tile" data-go="report"><span class="tile-icon">📝</span>Field Reports</button>
     </div>
 
     <section class="info-block">
@@ -98,6 +99,247 @@
     <div id="hospital-list"></div>
   </main>
 
+  <main id="screen-report" class="screen">
+    <h2 class="screen-title">Field Reports</h2>
+    <p class="screen-sub">DOH keeps almost no snakebite data for Palawan — which is why no antivenom has been
+    developed yet for <i>N. sumatrana meolepis</i>, the vipers, or <i>O. bungarus</i>. <strong>Your reports build
+    that evidence base</strong> for researchers, DOH, and the Philippine Toxinology Society.</p>
+    <div class="choice-cards">
+      <button class="choice-card" data-go="report-bite">
+        <span class="choice-emoji">🐍</span>
+        <strong>Snakebite Incident</strong>
+        <small>Bite details, symptoms, first aid, treatment &amp; outcome — research-grade.</small>
+      </button>
+      <button class="choice-card" data-go="report-sighting">
+        <span class="choice-emoji">👀</span>
+        <strong>Snake Sighting</strong>
+        <small>Geo-tagged photo + details of a live, injured, or dead snake.</small>
+      </button>
+    </div>
+    <button class="btn primary wide" data-go="report-log">📋 My Reports (<span id="report-count">0</span>)</button>
+    <p class="muted tiny" style="margin-top:12px">Reports stay on this device until you tap <strong>Share</strong> or
+    <strong>Download</strong> — nothing is sent automatically. Name and contact are optional; location, date,
+    symptoms, and outcome are the data that matter for research.</p>
+  </main>
+
+  <main id="screen-report-bite" class="screen">
+    <h2 class="screen-title">🐍 Snakebite Incident Report</h2>
+    <form id="form-bite" class="report-form">
+      <h3>When &amp; where</h3>
+      <div class="row2">
+        <label>Date of bite<input type="date" id="bite-date" /></label>
+        <label>Time<input type="time" id="bite-time" /></label>
+      </div>
+      <label>Municipality
+        <select id="bite-muni"><option value="">— select —</option></select>
+      </label>
+      <label>Barangay / sitio<input type="text" id="bite-brgy" placeholder="e.g. Brgy. Tubtub" /></label>
+      <button type="button" class="btn ghost" id="bite-geo">📍 Use my current location (GPS)</button>
+      <p class="muted tiny" id="bite-geo-status">GPS strongly preferred — it is core research data.</p>
+      <div class="row2">
+        <label>Latitude (manual)<input type="text" id="bite-lat" placeholder="9.123456" /></label>
+        <label>Longitude (manual)<input type="text" id="bite-lng" placeholder="118.123456" /></label>
+      </div>
+
+      <h3>Who was bitten</h3>
+      <div class="row2">
+        <label>Age<input type="number" id="bite-age" min="0" max="120" placeholder="e.g. 27" /></label>
+        <div class="pill-row">
+          <label class="pill"><input type="radio" name="bite-sex" value="M" /> Male</label>
+          <label class="pill"><input type="radio" name="bite-sex" value="F" /> Female</label>
+          <label class="pill"><input type="radio" name="bite-sex" value="other" /> Other</label>
+        </div>
+      </div>
+
+      <h3>The snake</h3>
+      <label>Species (if known)
+        <select id="bite-species"><option value="unknown">Unknown snake</option></select>
+      </label>
+      <label>How was it identified?<input type="text" id="bite-species-notes" placeholder="photo, brought the snake, guess…" /></label>
+      <label class="photo-label">📷 Photo of the snake (if any)
+        <input type="file" id="bite-photo" accept="image/*" />
+      </label>
+      <img id="bite-photo-preview" class="photo-preview" alt="snake photo preview" hidden />
+
+      <h3>Circumstances</h3>
+      <label>Setting
+        <select id="bite-setting">
+          <option value="">— select —</option>
+          <option>Farm / plantation</option><option>Forest / grassland</option>
+          <option>Road / trail</option><option>Inside or near the house</option>
+          <option>Shoreline / boat</option><option>Other</option>
+        </select>
+      </label>
+      <label>What was the person doing?<input type="text" id="bite-activity" placeholder="farming, walking at night, cleaning…" /></label>
+      <label>Bite site
+        <select id="bite-site">
+          <option value="">— select —</option>
+          <option>Hand / arm</option><option>Foot / leg</option>
+          <option>Torso</option><option>Head / face</option><option>Other</option>
+        </select>
+      </label>
+      <div class="pill-row">
+        <label class="pill"><input type="radio" name="bite-provoked" value="provoked" /> Provoked (handled/attacked)</label>
+        <label class="pill"><input type="radio" name="bite-provoked" value="unprovoked" /> Unprovoked</label>
+        <label class="pill"><input type="radio" name="bite-provoked" value="unknown" /> Unknown</label>
+      </div>
+
+      <h3>Symptoms observed</h3>
+      <div class="check-grid">
+        <label class="check"><input type="checkbox" name="bite-symptom" value="swelling" /> Swelling</label>
+        <label class="check"><input type="checkbox" name="bite-symptom" value="pain" /> Severe pain</label>
+        <label class="check"><input type="checkbox" name="bite-symptom" value="bleeding" /> Bleeding that won't stop</label>
+        <label class="check"><input type="checkbox" name="bite-symptom" value="blistering" /> Blisters</label>
+        <label class="check"><input type="checkbox" name="bite-symptom" value="bruising" /> Bruising</label>
+        <label class="check"><input type="checkbox" name="bite-symptom" value="numbness" /> Numbness / tingling</label>
+        <label class="check"><input type="checkbox" name="bite-symptom" value="drooping-eyelids" /> Drooping eyelids</label>
+        <label class="check"><input type="checkbox" name="bite-symptom" value="difficulty-breathing" /> Difficulty breathing</label>
+        <label class="check"><input type="checkbox" name="bite-symptom" value="difficulty-swallowing" /> Difficulty swallowing</label>
+        <label class="check"><input type="checkbox" name="bite-symptom" value="blurred-vision" /> Blurred vision</label>
+        <label class="check"><input type="checkbox" name="bite-symptom" value="dizziness" /> Dizziness</label>
+        <label class="check"><input type="checkbox" name="bite-symptom" value="nausea-vomiting" /> Nausea / vomiting</label>
+        <label class="check"><input type="checkbox" name="bite-symptom" value="dark-urine" /> Dark urine</label>
+        <label class="check"><input type="checkbox" name="bite-symptom" value="bleeding-gums" /> Bleeding gums / nose</label>
+        <label class="check"><input type="checkbox" name="bite-symptom" value="shock-unconscious" /> Collapse / unconscious</label>
+      </div>
+
+      <h3>First aid done</h3>
+      <div class="check-grid">
+        <label class="check warn"><input type="checkbox" name="bite-aid" value="tourniquet" /> ⚠️ Tourniquet</label>
+        <label class="check warn"><input type="checkbox" name="bite-aid" value="cut-suck" /> ⚠️ Cut / sucked wound</label>
+        <label class="check warn"><input type="checkbox" name="bite-aid" value="herbal-oral" /> ⚠️ Herbal / oral remedy</label>
+        <label class="check"><input type="checkbox" name="bite-aid" value="ice" /> Ice</label>
+        <label class="check"><input type="checkbox" name="bite-aid" value="alcohol" /> Alcohol on wound</label>
+        <label class="check"><input type="checkbox" name="bite-aid" value="antiseptic" /> Antiseptic / clean water</label>
+        <label class="check"><input type="checkbox" name="bite-aid" value="immobilized" /> Immobilised / carried</label>
+        <label class="check"><input type="checkbox" name="bite-aid" value="none" /> None</label>
+      </div>
+      <label>Other first aid<input type="text" id="bite-aid-other" /></label>
+
+      <h3>Care &amp; outcome</h3>
+      <label>Where was care sought?<input type="text" id="bite-facility" placeholder="hospital / RHU / albularyo / none" /></label>
+      <div class="pill-row">
+        <label class="pill"><input type="radio" name="bite-av" value="yes" /> Antivenom given</label>
+        <label class="pill"><input type="radio" name="bite-av" value="no" /> None given</label>
+        <label class="pill"><input type="radio" name="bite-av" value="unknown" /> Unknown</label>
+      </div>
+      <label>Time from bite to care
+        <select id="bite-ttc">
+          <option value="">— select —</option>
+          <option>Under 1 hour</option><option>1–3 hours</option><option>3–6 hours</option>
+          <option>6–12 hours</option><option>More than 12 hours</option><option>Has not sought care</option>
+        </select>
+      </label>
+      <div class="pill-row">
+        <label class="pill"><input type="radio" name="bite-outcome" value="recovered" /> Fully recovered</label>
+        <label class="pill"><input type="radio" name="bite-outcome" value="recovering" /> Recovering / admitted</label>
+        <label class="pill"><input type="radio" name="bite-outcome" value="died" /> Died</label>
+        <label class="pill"><input type="radio" name="bite-outcome" value="unknown" /> Unknown</label>
+      </div>
+
+      <h3>Reporter (optional — for follow-up)</h3>
+      <div class="row2">
+        <label>Name<input type="text" id="bite-name" /></label>
+        <label>Contact #<input type="text" id="bite-contact" /></label>
+      </div>
+      <label>Relationship to victim
+        <select id="bite-relation">
+          <option value="">— select —</option>
+          <option>The victim</option><option>Family</option><option>Witness</option>
+          <option>Health worker</option><option>Rescue / LGU</option><option>Other</option>
+        </select>
+      </label>
+      <label>Notes<textarea id="bite-notes" rows="3" placeholder="anything else researchers should know"></textarea></label>
+      <p class="muted tiny" id="bite-error" hidden></p>
+      <button type="submit" class="btn primary wide">✅ Save incident report</button>
+    </form>
+    <div id="bite-success" class="success-box" hidden>
+      <h3>✅ Incident report saved</h3>
+      <p class="muted tiny">Report ID: <strong id="bite-success-id"></strong> — stored on this device.</p>
+      <div class="row2">
+        <button class="btn primary" id="bite-share-one">📤 Share this report</button>
+        <button class="btn ghost" data-go="report-log">📋 Go to My Reports</button>
+      </div>
+    </div>
+  </main>
+
+  <main id="screen-report-sighting" class="screen">
+    <h2 class="screen-title">👀 Snake Sighting Report</h2>
+    <form id="form-sighting" class="report-form">
+      <h3>When &amp; where</h3>
+      <div class="row2">
+        <label>Date<input type="date" id="sight-date" /></label>
+        <label>Time<input type="time" id="sight-time" /></label>
+      </div>
+      <label>Municipality
+        <select id="sight-muni"><option value="">— select —</option></select>
+      </label>
+      <label>Barangay / sitio<input type="text" id="sight-brgy" /></label>
+      <button type="button" class="btn ghost" id="sight-geo">📍 Use my current location (GPS)</button>
+      <p class="muted tiny" id="sight-geo-status">Geo-tag the sighting — this maps species distribution.</p>
+      <div class="row2">
+        <label>Latitude (manual)<input type="text" id="sight-lat" /></label>
+        <label>Longitude (manual)<input type="text" id="sight-lng" /></label>
+      </div>
+
+      <h3>The snake</h3>
+      <label>Species (best guess)
+        <select id="sight-species"><option value="unknown">Unknown snake</option></select>
+      </label>
+      <label class="photo-label">📷 Photo as proof (strongly encouraged)
+        <input type="file" id="sight-photo" accept="image/*" />
+      </label>
+      <img id="sight-photo-preview" class="photo-preview" alt="sighting photo preview" hidden />
+      <div class="row2">
+        <label>How many?<input type="number" id="sight-count" min="1" value="1" /></label>
+        <div class="pill-row">
+          <label class="pill"><input type="radio" name="sight-cond" value="alive" /> Alive</label>
+          <label class="pill"><input type="radio" name="sight-cond" value="injured" /> Injured</label>
+          <label class="pill"><input type="radio" name="sight-cond" value="dead" /> Dead</label>
+        </div>
+      </div>
+      <label>Setting
+        <select id="sight-setting">
+          <option value="">— select —</option>
+          <option>Farm / plantation</option><option>Forest / grassland</option>
+          <option>Road / trail</option><option>Inside or near the house</option>
+          <option>Shoreline / water</option><option>Other</option>
+        </select>
+      </label>
+      <label>Behaviour &amp; notes<textarea id="sight-notes" rows="3" placeholder="crossing the road at night, found in chicken coop, eating a frog…"></textarea></label>
+
+      <h3>Reporter (optional)</h3>
+      <div class="row2">
+        <label>Name<input type="text" id="sight-name" /></label>
+        <label>Contact #<input type="text" id="sight-contact" /></label>
+      </div>
+      <p class="muted tiny" id="sight-error" hidden></p>
+      <button type="submit" class="btn primary wide">✅ Save sighting report</button>
+    </form>
+    <div id="sight-success" class="success-box" hidden>
+      <h3>✅ Sighting report saved</h3>
+      <p class="muted tiny">Report ID: <strong id="sight-success-id"></strong> — stored on this device.</p>
+      <div class="row2">
+        <button class="btn primary" id="sight-share-one">📤 Share this report</button>
+        <button class="btn ghost" data-go="report-log">📋 Go to My Reports</button>
+      </div>
+    </div>
+  </main>
+
+  <main id="screen-report-log" class="screen">
+    <h2 class="screen-title">📋 My Reports</h2>
+    <p class="screen-sub">Everything is stored on this device. <strong>Share</strong> sends reports (JSON + summary)
+    to researchers, SAKA, PhiTonS, or yourself by email/cloud — or <strong>Download</strong> the raw data.</p>
+    <div class="export-row">
+      <button class="btn primary" id="rep-share">📤 Share all</button>
+      <button class="btn ghost" id="rep-json">⬇ JSON</button>
+      <button class="btn ghost" id="rep-csv">⬇ CSV</button>
+    </div>
+    <div id="report-log-list"></div>
+    <p class="muted tiny">Tip: share to your own email or cloud drive after every field trip — that becomes the
+    backup research archive.</p>
+  </main>
+
   <footer class="brand-foot">
     <img src="pagong.png" alt="-=pagong=- pagong logo" class="brand-logo" onerror="this.remove()" />
     <div class="brand-tag">by <strong>-=pagong=-</strong></div>
@@ -106,11 +348,14 @@
   <nav class="bottom-nav">
     <button class="nav-btn active" data-go="emergency">🆘<span>Emergency</span></button>
     <button class="nav-btn" data-go="aid">🩹<span>First Aid</span></button>
+    <button class="nav-btn" data-go="report">📝<span>Report</span></button>
     <button class="nav-btn" data-go="snakes">🐍<span>Snakes</span></button>
     <button class="nav-btn" data-go="directory">📞<span>Directory</span></button>
     <button class="nav-btn" data-go="hospitals">🏥<span>Hospitals</span></button>
   </nav>
 
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script src="app.js"></script>
+  <script src="report.js"></script>
 </body>
 </html>
