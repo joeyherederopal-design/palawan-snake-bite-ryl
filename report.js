@@ -287,7 +287,10 @@ function fillSelects() {
     if (typeof snakes === 'undefined' || !snakes || !snakes.length) return;
     const keep = sel.value;
     sel.innerHTML = '<option value="unknown">Unknown snake</option>' +
-      snakes.map(s => '<option>' + esc(s.title) + '</option>').join('') +
+      snakes.map(s => {
+        const local = s.localNames ? ' (' + Object.values(s.localNames).map(v => String(v).split(' (')[0]).join(', ') + ')' : '';
+        return '<option value="' + esc(s.title) + '">' + esc(s.title + local) + '</option>';
+      }).join('') +
       '<option value="other">Other (describe in notes)</option>';
     sel.value = keep;
     sel.dataset.filled = '1';

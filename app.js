@@ -54,7 +54,7 @@ let snakes = [];
 function renderSnakes(filter = '') {
   const q = filter.toLowerCase();
   const list = snakes.filter(s =>
-    !q || [s.title, s.scientificName, s.group, s.venom, s.habitat, s.alsoKnownAs]
+    !q || [s.title, s.scientificName, s.group, s.venom, s.habitat, s.alsoKnownAs, JSON.stringify(s.localNames || {})]
       .join(' ').toLowerCase().includes(q));
   $('#snake-cards').innerHTML = list.map(s => {
     const med = /medically significant/i.test(s.venom || '');
@@ -73,9 +73,10 @@ function renderSnakes(filter = '') {
         ${badge}
       </div>
       <div class="snake-body">
-        ${s.photo ? `<figure class="snake-photo"><img src="${s.photo}" alt="${esc(s.title)} — identification reference photo" loading="lazy" onerror="this.remove()" /><figcaption>Reference photo — compare key features before reporting an ID. ${esc(s.photoCredit || '')}</figcaption></figure>`
-        : `<div class="photo-needed" style="border:2px dashed #C8B896;border-radius:12px;padding:16px;text-align:center;margin-bottom:12px"><strong>📷 Photo needed</strong><p class="muted tiny" style="margin:6px 0 0">${esc(s.photoCredit || 'No verified ID photo for this species yet.')}</p></div>`}
+        ${(s.photos && s.photos.length ? s.photos : (s.photo ? [s.photo] : [])).map(p => `<figure class="snake-photo"><img src="${p}" alt="${esc(s.title)} — identification reference photo" loading="lazy" onerror="this.remove()" /><figcaption>Reference photo — compare key features before reporting an ID. ${esc(s.photoCredit || '')}</figcaption></figure>`).join('')}
+        ${s.photo ? '' : `<div class="photo-needed" style="border:2px dashed #C8B896;border-radius:12px;padding:16px;text-align:center;margin-bottom:12px"><strong>📷 Photo needed</strong><p class="muted tiny" style="margin:6px 0 0">${esc(s.photoCredit || 'No verified ID photo for this species yet.')}</p></div>`}
         <button class="chip" data-photo-for="${esc(s.id)}" style="margin-bottom:12px">📷 ${s.photo ? 'Submit a better photo' : 'Submit a photo'}</button>
+        ${s.localNames ? `<dl><dt>Local names</dt><dd>${esc(Object.entries(s.localNames).map(([k, v]) => k + ': ' + v).join(' · '))}</dd></dl>` : ''}
         ${s.alsoKnownAs ? `<dl><dt>Also known as</dt><dd>${esc(s.alsoKnownAs)}</dd></dl>` : ''}
         <dl><dt>Description</dt><dd>${esc(s.description)}</dd></dl>
         ${s.size ? `<dl><dt>Size</dt><dd>${esc(s.size)}</dd></dl>` : ''}
@@ -265,7 +266,7 @@ function setupSearchDropdowns() {
       const q = sInput.value.trim().toLowerCase();
       if (!q) { sDd.hidden = true; return; }
       const out = snakes
-        .filter(s => [s.title, s.scientificName, s.group, s.venom, s.alsoKnownAs].join(' ').toLowerCase().includes(q))
+        .filter(s => [s.title, s.scientificName, s.group, s.venom, s.alsoKnownAs, JSON.stringify(s.localNames || {})].join(' ').toLowerCase().includes(q))
         .slice(0, 8)
         .map(s => `<button class="dd-item" data-pick="${esc(s.title)}">
           <span class="dd-text"><strong>${esc(s.title)}</strong><small>${esc(s.scientificName)}</small></span>

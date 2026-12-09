@@ -38,7 +38,8 @@
     "https://en.wikipedia.org/wiki/Equatorial_spitting_cobra",
     "https://palawanwildfrontier.blogspot.com/2019/11/palawan-black-spitting-cobra.html"
    ],
-   "photoCredit": "Photo by -=pagong=- (Joey) — own field photo, used with the photographer's blessing."
+   "photoCredit": "Photo by -=pagong=- (Joey) — own field photo, used with the photographer's blessing.",
+   "localNames": null
   },
   {
    "id": "ophiophagus_bungarus",
@@ -69,7 +70,10 @@
     "https://europeanjournaloftaxonomy.eu/index.php/ejt/article/view/2681",
     "https://www.nature.com/articles/d44151-024-00196-3"
    ],
-   "photoCredit": "Photo needed — the catalog photo was labeled Ophiophagus hannah (India), which does not match this taxon (Ophiophagus bungarus, Sunda King Cobra)."
+   "photoCredit": "Photo needed — the catalog photo was labeled Ophiophagus hannah (India), which does not match this taxon (Ophiophagus bungarus, Sunda King Cobra).",
+   "localNames": {
+    "Visayan": "banakon (general term for king cobras — no Palawan-specific name recorded yet)"
+   }
   },
   {
    "id": "trimeresurus_schultzei",
@@ -95,7 +99,8 @@
    "sources": [
     "https://palawanwildfrontier.blogspot.com/2019/11/schultzs-pit-viper-spectacular-venomous_20.html"
    ],
-   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome."
+   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome.",
+   "localNames": null
   },
   {
    "id": "trimeresurus_flavomaculatus",
@@ -121,7 +126,8 @@
    "sources": [
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC12031257/"
    ],
-   "photoCredit": "Internet source (compiled in the SAKA PDF) — © William W. Lamar as marked; photographer permission pending — replacement welcome."
+   "photoCredit": "Internet source (compiled in the SAKA PDF) — © William W. Lamar as marked; photographer permission pending — replacement welcome.",
+   "localNames": null
   },
   {
    "id": "tropidolaemus_subannulatus",
@@ -149,7 +155,16 @@
    "sources": [
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC12031257/"
    ],
-   "photoCredit": "Internet source (compiled in the SAKA PDF) — © William W. Lamar as marked (Borneo specimen); permission pending — replacement welcome."
+   "photoCredit": "Photos by -=pagong=- (Joey) — own personal photos of a mandasaw (Wagler’s pit viper), central Palawan.",
+   "localNames": {
+    "Batak (central Palawan)": "mandasaw"
+   },
+   "photos": [
+    "sp-tropidolaemus_subannulatus.jpg",
+    "sp-tropidolaemus_subannulatus-2.jpg",
+    "sp-tropidolaemus_subannulatus-3.jpg",
+    "sp-tropidolaemus_subannulatus-4.jpg"
+   ]
   },
   {
    "id": "calliophis_bilineatus",
@@ -175,7 +190,10 @@
    "sources": [
     "03 SNAKES OF PALAWAN_ PDF (SAKA)"
    ],
-   "photoCredit": "Internet source (compiled in the SAKA PDF) — © L. Villegas / Reptile & Amphibian Database Philippines as marked; permission pending — replacement welcome."
+   "photoCredit": "Internet source (compiled in the SAKA PDF) — © L. Villegas / Reptile & Amphibian Database Philippines as marked; permission pending — replacement welcome.",
+   "localNames": {
+    "Cuyonon": "Ugto-ugto"
+   }
   },
   {
    "id": "laticauda_semifasciata",
@@ -202,7 +220,10 @@
    "sources": [
     "03 SNAKES OF PALAWAN_ PDF (SAKA)"
    ],
-   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome."
+   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome.",
+   "localNames": {
+    "Local": "walo-walo"
+   }
   },
   {
    "id": "boiga_cynodon",
@@ -221,7 +242,8 @@
    "sources": [
     "03 SNAKES OF PALAWAN_ PDF (SAKA)"
    ],
-   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome."
+   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome.",
+   "localNames": null
   },
   {
    "id": "boiga_dendrophila",
@@ -243,7 +265,10 @@
    "sources": [
     "03 SNAKES OF PALAWAN_ PDF (SAKA)"
    ],
-   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome."
+   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome.",
+   "localNames": {
+    "Cuyonon": "binturan"
+   }
   },
   {
    "id": "boiga_schultzei",
@@ -262,7 +287,8 @@
    "sources": [
     "03 SNAKES OF PALAWAN_ PDF (SAKA)"
    ],
-   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome."
+   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome.",
+   "localNames": null
   },
   {
    "id": "ahaetulla_prasina",
@@ -271,7 +297,8 @@
    "group": "mildly_venomous",
    "venom": "Mildly venomous (rear-fanged) — not dangerous to humans",
    "alsoKnownAs": [
-    "Green vine snake"
+    "Green vine snake",
+    "whip snake"
    ],
    "description": [
     "Extremely slender bright green snake with a pointed snout",
@@ -284,7 +311,12 @@
    "sources": [
     "03 SNAKES OF PALAWAN_ PDF (SAKA)"
    ],
-   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome."
+   "photoCredit": "Photos by -=pagong=- (Joey) — own personal photos of the vine snake (whip snake).",
+   "localNames": null,
+   "photos": [
+    "sp-ahaetulla_prasina.jpg",
+    "sp-ahaetulla_prasina-2.jpg"
+   ]
   },
   {
    "id": "psammodynastes_pulverulentus",
@@ -304,7 +336,8 @@
    "sources": [
     "03 SNAKES OF PALAWAN_ PDF (SAKA)"
    ],
-   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome."
+   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome.",
+   "localNames": null
   },
   {
    "id": "chrysopelea_paradisi",
@@ -326,7 +359,8 @@
    "sources": [
     "03 SNAKES OF PALAWAN_ PDF (SAKA)"
    ],
-   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome."
+   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome.",
+   "localNames": null
   },
   {
    "id": "dryophiops_rubescens",
@@ -345,7 +379,8 @@
    "sources": [
     "03 SNAKES OF PALAWAN_ PDF (SAKA)"
    ],
-   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome."
+   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome.",
+   "localNames": null
   },
   {
    "id": "cerberus_schneiderii",
@@ -368,7 +403,8 @@
    "sources": [
     "03 SNAKES OF PALAWAN_ PDF (SAKA)"
    ],
-   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome."
+   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome.",
+   "localNames": null
   },
   {
    "id": "gerarda_prevostiana",
@@ -387,7 +423,8 @@
    "sources": [
     "03 SNAKES OF PALAWAN_ PDF (SAKA)"
    ],
-   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome."
+   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome.",
+   "localNames": null
   },
   {
    "id": "rhabdophis_chrysargos",
@@ -406,7 +443,8 @@
    "sources": [
     "03 SNAKES OF PALAWAN_ PDF (SAKA)"
    ],
-   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome."
+   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome.",
+   "localNames": null
   },
   {
    "id": "xenopeltis_unicolor",
@@ -424,7 +462,8 @@
    "sources": [
     "03 SNAKES OF PALAWAN_ PDF (SAKA)"
    ],
-   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome."
+   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome.",
+   "localNames": null
   },
   {
    "id": "aplopeltura_boa",
@@ -442,7 +481,8 @@
    "sources": [
     "03 SNAKES OF PALAWAN_ PDF (SAKA)"
    ],
-   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome."
+   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome.",
+   "localNames": null
   },
   {
    "id": "calamaria_palawanensis",
@@ -460,7 +500,8 @@
    "sources": [
     "03 SNAKES OF PALAWAN_ PDF (SAKA)"
    ],
-   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome."
+   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome.",
+   "localNames": null
   },
   {
    "id": "calamaria_virgulata",
@@ -478,7 +519,8 @@
    "sources": [
     "03 SNAKES OF PALAWAN_ PDF (SAKA)"
    ],
-   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome."
+   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome.",
+   "localNames": null
   },
   {
    "id": "coelognathus_philippinus",
@@ -496,7 +538,8 @@
    "sources": [
     "03 SNAKES OF PALAWAN_ PDF (SAKA)"
    ],
-   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome."
+   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome.",
+   "localNames": null
   },
   {
    "id": "dendrelaphis_caudolineatus",
@@ -514,7 +557,8 @@
    "sources": [
     "03 SNAKES OF PALAWAN_ PDF (SAKA)"
    ],
-   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome."
+   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome.",
+   "localNames": null
   },
   {
    "id": "dendrelaphis_levitoni",
@@ -532,7 +576,8 @@
    "sources": [
     "03 SNAKES OF PALAWAN_ PDF (SAKA)"
    ],
-   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome."
+   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome.",
+   "localNames": null
   },
   {
    "id": "dendrelaphis_marenae",
@@ -550,7 +595,8 @@
    "sources": [
     "03 SNAKES OF PALAWAN_ PDF (SAKA)"
    ],
-   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome."
+   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome.",
+   "localNames": null
   },
   {
    "id": "dendrelaphis_philippinensis",
@@ -568,7 +614,8 @@
    "sources": [
     "03 SNAKES OF PALAWAN_ PDF (SAKA)"
    ],
-   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome."
+   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome.",
+   "localNames": null
   },
   {
    "id": "lycodon_sealei",
@@ -586,7 +633,8 @@
    "sources": [
     "03 SNAKES OF PALAWAN_ PDF (SAKA)"
    ],
-   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome."
+   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome.",
+   "localNames": null
   },
   {
    "id": "dryocalamus_philippinus",
@@ -604,7 +652,8 @@
    "sources": [
     "03 SNAKES OF PALAWAN_ PDF (SAKA)"
    ],
-   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome."
+   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome.",
+   "localNames": null
   },
   {
    "id": "lycodon_capucinus",
@@ -623,7 +672,8 @@
    "sources": [
     "03 SNAKES OF PALAWAN_ PDF (SAKA)"
    ],
-   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome."
+   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome.",
+   "localNames": null
   },
   {
    "id": "gonyosoma_oxycephalum",
@@ -641,7 +691,8 @@
    "sources": [
     "03 SNAKES OF PALAWAN_ PDF (SAKA)"
    ],
-   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome."
+   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome.",
+   "localNames": null
   },
   {
    "id": "indotyphlops_braminus",
@@ -662,7 +713,8 @@
    "sources": [
     "03 SNAKES OF PALAWAN_ PDF (SAKA)"
    ],
-   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome."
+   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome.",
+   "localNames": null
   },
   {
    "id": "oligodon_notospilus",
@@ -680,7 +732,8 @@
    "sources": [
     "03 SNAKES OF PALAWAN_ PDF (SAKA)"
    ],
-   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome."
+   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome.",
+   "localNames": null
   },
   {
    "id": "oligodon_perkinsi",
@@ -698,7 +751,8 @@
    "sources": [
     "03 SNAKES OF PALAWAN_ PDF (SAKA)"
    ],
-   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome."
+   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome.",
+   "localNames": null
   },
   {
    "id": "ptyas_carinata",
@@ -719,7 +773,10 @@
    "sources": [
     "03 SNAKES OF PALAWAN_ PDF (SAKA)"
    ],
-   "photoCredit": "Photo by a friend of -=pagong=- via Facebook — used with the owner's permission."
+   "photoCredit": "Photo by a friend of -=pagong=- via Facebook — used with the owner's permission.",
+   "localNames": {
+    "Local": "tres-kantos (lit. 'three corners' — its triangular body)"
+   }
   },
   {
    "id": "malayopython_reticulatus",
@@ -738,7 +795,16 @@
    "sources": [
     "03 SNAKES OF PALAWAN_ PDF (SAKA)"
    ],
-   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome."
+   "photoCredit": "Photos by -=pagong=- (Joey) — own personal photos of a sawa (reticulated python).",
+   "localNames": {
+    "Filipino": "sawa"
+   },
+   "photos": [
+    "sp-malayopython_reticulatus.jpg",
+    "sp-malayopython_reticulatus-2.jpg",
+    "sp-malayopython_reticulatus-3.jpg",
+    "sp-malayopython_reticulatus-4.jpg"
+   ]
   }
  ]
 }
