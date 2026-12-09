@@ -38,7 +38,8 @@ async function renderAid() {
       ${s.actionType === 'call911'
         ? `<a class="step-action" href="tel:911">📞 ${esc(s.actionTitle || 'Call 911')}</a>` : ''}
     </div>`).join('');
-  $('#aid-avoid').innerHTML = (data.avoid || []).map(a => `
+  $('#aid-avoid').innerHTML = (Array.isArray(data.avoid) ? data.avoid
+    : (data.avoid && Array.isArray(data.avoid.items) ? data.avoid.items : [])).map(a => `
     <div class="avoid-item">🚫 ${esc(a)}</div>`).join('');
   document.querySelectorAll('.step-card').forEach(card =>
     card.addEventListener('click', (e) => {
@@ -160,7 +161,11 @@ async function renderHospitals() {
         <span class="badge noav">NO ANTIVENOM</span>
         ${h.verified ? '<span class="badge nonmed">VERIFIED</span>' : ''}
       </div>
-      ${h.phone ? chips([h.phone]) : '<div class="row-note">Phone to verify</div>'}
+      <div class="chips">
+        ${h.phone ? `<a class="chip" href="${telHref(h.phone)}">📞 ${esc(h.phone)}</a>` : ''}
+        <a class="chip" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${h.lat && h.lng ? h.lat + ',' + h.lng : encodeURIComponent((h.name || '') + ' ' + (h.municipality || '') + ' Palawan')}">📍 Directions</a>
+      </div>
+      ${h.phone ? '' : '<div class="row-note">Phone to verify</div>'}
       ${h.notes ? `<div class="hosp-note">${esc(h.notes)}</div>` : ''}
     </div>`).join('');
 }

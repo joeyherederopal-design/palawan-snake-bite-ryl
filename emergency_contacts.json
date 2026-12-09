@@ -1,237 +1,677 @@
 {
-  "reviewStatus": "Compiled 2026-12-07. MDRRMO: Provincial Gov of Palawan (palawan.gov.ph/emergency). Hospitals: palawan.gov.ph/hospitals + PHO list + hospital sites. BFP/PNP: official station FB pages, LGU sites, user poster. DILG/LGU numbers intentionally EXCLUDED from the app (see docs/dilg_lgu_reference.json). RECONFIRM annually — numbers change.",
-  "provinceWide": [
-    { "office": "Sagip Palawan (PDRRMO Rescue)", "numbers": ["165"], "dial": ["165"], "source": "palawan_gov + project owner 2026-12-07", "verified": true, "note": "Provincial rescue hotline — now branded 'Sagip Palawan'" },
-    { "office": "Sagip Palawan (PDRRMO) mobile / EOC (community list)", "numbers": ["0917-134-2859", "0917-119-7036", "0909-877-9665"], "dial": ["09171342859", "09171197036", "09098779665"], "source": "community", "verified": false },
-    { "office": "Provincial Hospital (Ospital ng Palawan)", "numbers": ["169", "(048) 433-2621", "(048) 434-6864"], "dial": ["169", "0484332621", "0484346864"], "source": "palawan_gov + DOH listing", "verified": true },
-    { "office": "Palawan Adventist Hospital", "numbers": ["(048) 433-2156", "(048) 433-2344", "(048) 434-4666"], "dial": ["0484332156", "0484332344", "0484344666"], "source": "palawan_gov + DOH listing", "verified": true },
-    { "office": "MMG-CHP Cooperative Hospital", "numbers": ["(048) 433-6137", "(048) 434-5580", "(048) 434-3255"], "dial": ["0484336137", "0484345580", "0484343255"], "source": "palawan_gov + DOH listing", "verified": true },
-    { "office": "ACE Medical Center Palawan", "numbers": ["(048) 717-0019", "0917-632-3103"], "dial": ["0487170019", "09176323103"], "source": "DOH hospital directory", "verified": true, "note": "Private hospital, Brgy. San Pedro, Puerto Princesa" },
-    { "office": "Philippine Red Cross Palawan", "numbers": ["(048) 433-6362", "143"], "dial": ["0484336362", "143"], "source": "ppc_city", "verified": true },
-    { "office": "Provincial Health Office", "numbers": ["(048) 433-2721"], "dial": ["0484332721"], "source": "ppc_city", "verified": true },
-    { "office": "Fire Department / BFP Palawan", "numbers": ["160", "(048) 434-2076", "(048) 433-2062"], "dial": ["160", "0484342076", "0484332062"], "source": "palawan_gov", "verified": true, "note": "Backup contact — BFP rarely responds to snakebite" },
-    { "office": "Police Station (provincial)", "numbers": ["116", "(048) 433-9826", "(048) 433-9827"], "dial": ["116", "0484339826", "0484339827"], "source": "palawan_gov", "verified": true, "note": "Backup contact" },
-    { "office": "Palawan Police Provincial Office (PalPPO)", "numbers": ["0917-677-2779"], "dial": ["09176772779"], "source": "FB (Palawan Police Provincial Office)", "verified": true, "note": "Camp Higinio A. Mendoza Sr.; for emergencies dial 911" },
-    { "office": "KAAC Patrol", "numbers": ["117"], "dial": ["117"], "source": "palawan_gov", "verified": true },
-    { "office": "Philippine Coast Guard Palawan", "numbers": ["(048) 433-2974"], "dial": ["0484332974"], "source": "palawan_gov", "verified": true },
-    { "office": "WESCOM (AFP)", "numbers": ["(048) 433-2311", "(048) 433-2411"], "dial": ["0484332311", "0484332411"], "source": "palawan_gov", "verified": true },
-    { "office": "Naval Forces West", "numbers": ["(048) 433-2011", "(048) 433-2801"], "dial": ["0484332011", "0484332801"], "source": "palawan_gov", "verified": true },
-    { "office": "570th CTW, Philippine Air Force", "numbers": ["(048) 433-3991", "(048) 433-8225"], "dial": ["0484333991", "0484338225"], "source": "palawan_gov", "verified": true }
-  ],
-  "puertoPrincesaCity": [
-    { "office": "KAAC / Kilos Agad Action Center", "numbers": ["(048) 434-9426", "(048) 433-5322"], "dial": ["0484349426", "0484335322"], "source": "ppc_city", "verified": true },
-    { "office": "CDRRMO (City Disaster Office)", "numbers": ["0965-314-8399"], "dial": ["09653148399"], "source": "community", "verified": false, "note": "Confirm with city hall" },
-    { "office": "BFP Puerto Princesa City Fire Station", "numbers": ["160", "(048) 434-2076", "(048) 433-0012", "0925-707-7710", "0977-855-1600"], "dial": ["160", "0484342076", "0484330012", "09257077710", "09778551600"], "source": "ppc_city + PIA/PDN", "verified": true },
-    { "office": "City Police Station", "numbers": ["166", "(048) 434-9890", "(048) 434-9889"], "dial": ["166", "0484349890", "0484349889"], "source": "ppc_city", "verified": true },
-    { "office": "Police Maritime", "numbers": ["(048) 433-3262"], "dial": ["0484333262"], "source": "ppc_city", "verified": true },
-    { "office": "City Health Office (CHO)", "numbers": ["(048) 434-6582", "(048) 717-8084"], "dial": ["0484346582", "0487178084"], "source": "ppc_city", "verified": true }
-  ],
-  "municipalities": [
-    {
-      "name": "Aborlan",
-      "mdrrmo": ["0977-810-0007", "0912-120-2000"],
-      "bfp": ["0949-821-6535", "0915-603-1372", "(048) 717-3600"],
-      "bfpNote": "Aborlan Fire Station (official FB page)",
-      "pnp": [], "rhu": [],
-      "hospital": [],
-      "hospitalNote": "Aborlan Medicare Hospital (provincial) — aborlanmh@palawan.gov.ph; phone to verify"
-    },
-    {
-      "name": "Agutaya",
-      "mdrrmo": ["0968-375-9069", "0963-496-0390"],
-      "bfp": [], "bfpNote": "Municipal Fire Prevention Office (LGU-run)",
-      "pnp": [], "rhu": [],
-      "hospital": [],
-      "hospitalNote": "No hospital — nearest: Cuyo District Hospital or CSGH Culion (boat transfer)"
-    },
-    {
-      "name": "Araceli",
-      "mdrrmo": ["0926-308-5827", "0912-419-0079", "0953-972-6368", "0951-084-0126", "0965-154-9969", "0995-863-9637"],
-      "mdrrmoNote": "First two per provincial page; four more per Araceli eLGU site (MDRRMO/MHO/MAO block — split to confirm)",
-      "pnp": ["0998-598-5852"],
-      "bfp": ["0946-018-9788"], "bfpNote": "Araceli eLGU website (official)",
-      "rhu": ["0938-447-7568"], "rhuNote": "MHO per eLGU website",
-      "hospital": [],
-      "hospitalNote": "Araceli-Dumaran District Hospital (provincial) — aracelidumarandh@palawan.gov.ph; phone to verify",
-      "pcg": ["0967-897-0348"], "pcgNote": "Coast Guard Sub-Station Araceli (eLGU website)"
-    },
-    {
-      "name": "Balabac",
-      "mdrrmo": ["0951-084-0255"],
-      "bfp": [], "bfpNote": "Municipal Fire Prevention Office (LGU-run)",
-      "pnp": [], "rhu": [],
-      "hospital": [],
-      "hospitalNote": "Balabac District Hospital (provincial) — balabacdh@palawan.gov.ph; phone to verify"
-    },
-    {
-      "name": "Bataraza",
-      "mdrrmo": ["0947-429-8055", "0965-248-4467"],
-      "bfp": [], "bfpNote": "FB page: 'Bfp Mimaropa Bataraza' — message for hotline",
-      "pnp": [], "pnpNote": "FB page: 'Bataraza Municipal Police Station' (PCRBatarazaMps) — message for hotline",
-      "rhu": [],
-      "hospital": ["(048) 750-2289", "(048) 433-2652", "0917-575-0134"],
-      "hospitalNote": "Bataraza District Hospital / Rio Tuba facility (Nickel Ave., Rio Tuba) — numbers per DOH directory, verify which facility"
-    },
-    {
-      "name": "Brooke's Point",
-      "mdrrmo": ["0977-215-4818", "0997-601-2870"],
-      "bfp": ["0906-961-9527"],
-      "bfpNote": "BFP Brooke's Point Fire Station — official poster photographed by user (2026-12)",
-      "pnp": [], "rhu": [],
-      "hospital": ["0965-248-9260", "0951-996-6879"],
-      "hospitalNote": "Southern Palawan Provincial Hospital, Brgy. Tubtub/Pangobilian — Level 1, 50 beds (numbers via Malasakit list + ClinicFinder — verify)"
-    },
-    {
-      "name": "Busuanga",
-      "mdrrmo": ["0966-476-1174"],
-      "bfp": [], "bfpNote": "FB page: 'Bfp Mimaropa Busuanga Fstn' — message for hotline",
-      "pnp": [], "rhu": [],
-      "hospital": [],
-      "hospitalNote": "Francisco F. Ponce de Leon Hospital (provincial) is in this area — ffpdlh@palawan.gov.ph, phone to verify; CSGH Culion is the referral center"
-    },
-    {
-      "name": "Cagayancillo",
-      "mdrrmo": ["0917-139-8622"],
-      "bfp": [], "bfpNote": "Municipal Fire Prevention Office (LGU-run)",
-      "pnp": [], "rhu": [],
-      "hospital": [],
-      "hospitalNote": "No hospital — nearest: Cuyo District Hospital (boat transfer)"
-    },
-    {
-      "name": "Coron",
-      "mdrrmo": ["0930-750-4602", "0995-678-1734", "0995-394-3432", "0921-718-4293"],
-      "bfp": ["0998-434-6226", "0915-603-1376"],
-      "bfpNote": "Coron Fire Station (official BFP FB page)",
-      "pnp": [], "rhu": [],
-      "hospital": [],
-      "hospitalNote": "Coron District Hospital (provincial) — corondh@palawan.gov.ph, phone to verify; CSGH Culion for higher care"
-    },
-    {
-      "name": "Culion",
-      "mdrrmo": ["0967-396-9828", "0999-705-1595"],
-      "bfp": [], "bfpNote": "FB page: 'Bfp Mimaropa Culion FStn' — message for hotline",
-      "pnp": [], "rhu": [],
-      "hospital": ["(048) 433-7743", "0921-760-7239", "0906-202-9640"],
-      "hospitalNote": "Culion Sanitarium & General Hospital (DOH, Level II, ICU/NICU) — the referral center for ALL Northern Palawan; OPD hotline 0920-102-1794"
-    },
-    {
-      "name": "Cuyo",
-      "mdrrmo": ["0946-745-6403", "0975-842-0041"],
-      "bfp": [], "bfpNote": "Regular BFP fire station — ask via 'Bfp Mimaropa Cuyo' FB",
-      "pnp": [], "rhu": [],
-      "hospital": [],
-      "hospitalNote": "Cuyo District Hospital (provincial) — cuyodh@palawan.gov.ph; phone to verify"
-    },
-    {
-      "name": "Dumaran",
-      "mdrrmo": ["0905-339-8097", "0970-144-5248"],
-      "bfp": [], "bfpNote": "Municipal Fire Prevention Office (LGU-run)",
-      "pnp": [], "rhu": [],
-      "hospital": [],
-      "hospitalNote": "Araceli-Dumaran District Hospital (provincial) — aracelidumarandh@palawan.gov.ph; phone to verify"
-    },
-    {
-      "name": "El Nido",
-      "mdrrmo": ["0948-068-7540", "0975-678-9599"],
-      "bfp": ["0919-541-3371", "(048) 723-0032"],
-      "bfpNote": "Two numbers in travel sources (Sep 2026) — verify with LGU",
-      "pnp": ["0998-598-5864", "(048) 723-0015"],
-      "pnpNote": "Travel sources — verify with PNP El Nido",
-      "rhu": ["0998-569-4813"], "rhuNote": "Municipal Health Office (travel source — verify)",
-      "hospital": ["0915-837-4260"],
-      "hospitalNote": "El Nido Community Hospital (provincial), Brgy. Pasadeña — 24-hr ER (travel source — verify); serious cases referred to Taytay/CSGH/PPC"
-    },
-    {
-      "name": "Kalayaan",
-      "mdrrmo": ["0948-405-9424"],
-      "bfp": [], "pnp": [], "rhu": [],
-      "hospital": [],
-      "hospitalNote": "No hospital — AFP/WESCOM medical facilities; evacuation via PCG"
-    },
-    {
-      "name": "Linapacan",
-      "mdrrmo": ["0948-221-8889", "0999-705-7538"],
-      "bfp": [], "bfpNote": "FB page: 'Bfp Mimaropa Linapacan Mfpo' — message for hotline",
-      "pnp": [], "rhu": [],
-      "hospital": [],
-      "hospitalNote": "No hospital — referral center: CSGH Culion (boat transfer)"
-    },
-    {
-      "name": "Magsaysay",
-      "mdrrmo": ["0981-020-9271"],
-      "mdrrmoNote": "Published as '0981020-9271' — formatted 0981-020-9271; confirm with PDRRMO",
-      "bfp": [], "bfpNote": "FB pages: 'Bfp Mimaropa Magsaysay Mfpo/FS' — message for hotline",
-      "pnp": [], "rhu": [],
-      "hospital": [],
-      "hospitalNote": "No hospital — nearest: Cuyo District Hospital (boat transfer)"
-    },
-    {
-      "name": "Narra",
-      "mdrrmo": ["0938-347-6080", "0917-599-9811"],
-      "bfp": [], "bfpNote": "FB page: 'Bfp Mimaropa Narra Fstn' (facebook.com/bfp.narra) — message for hotline",
-      "pnp": [], "rhu": [],
-      "hospital": [],
-      "hospitalNote": "Narra Municipal Hospital (provincial) — narramh@palawan.gov.ph; phone to verify"
-    },
-    {
-      "name": "Quezon",
-      "mdrrmo": ["0917-137-5223"],
-      "bfp": [], "bfpNote": "Regular BFP fire station — ask via 'Bfp Mimaropa Quezon' FB",
-      "pnp": [], "rhu": [],
-      "hospital": [],
-      "hospitalNote": "Quezon Medicare Hospital (provincial) — quezonmh@palawan.gov.ph; phone to verify"
-    },
-    {
-      "name": "Rizal",
-      "mdrrmo": ["0999-993-8869", "0946-430-7442"],
-      "bfp": [], "bfpNote": "Municipal Fire Prevention Office (LGU-run)",
-      "pnp": [], "rhu": [],
-      "hospital": [],
-      "hospitalNote": "Dr. Jose Rizal District Hospital (provincial) — rizaldh@palawan.gov.ph; phone to verify"
-    },
-    {
-      "name": "Roxas",
-      "mdrrmo": ["0910-020-0456"],
-      "bfp": [], "bfpNote": "Regular BFP fire station — ask via 'Bfp Mimaropa Roxas' FB",
-      "pnp": [], "rhu": [],
-      "hospital": [],
-      "hospitalNote": "Roxas Medicare Hospital (provincial) — roxasmh@palawan.gov.ph; phone to verify"
-    },
-    {
-      "name": "San Vicente",
-      "mdrrmo": ["0968-855-1869", "0917-775-8805", "0907-260-9932"],
-      "mdrrmoNote": "0968-855-1869 + rescue 0907-260-9932 per official LGU site (Nov 2026); 0917-775-8805 per provincial page",
-      "pnp": ["0939-903-9192"],
-      "bfp": ["0948-150-2176"], "bfpNote": "BFP San Vicente (official LGU website)",
-      "rhu": ["0998-988-0501", "0917-112-6998"], "rhuNote": "RHU/MHO (official LGU website + RHU FB)",
-      "hospital": ["0981-073-4942"],
-      "hospitalNote": "San Vicente District Hospital (provincial) — official LGU website",
-      "pcg": ["0995-554-9186"]
-    },
-    {
-      "name": "Sofronio Española",
-      "mdrrmo": ["0935-700-0148", "0963-397-0649"],
-      "bfp": ["0961-728-3357", "0915-603-1482"],
-      "bfpNote": "Directory listing — verify with LGU",
-      "pnp": [], "rhu": [],
-      "hospital": [],
-      "hospitalNote": "Sofronio Española District Hospital (provincial) — s.espanoladh@palawan.gov.ph; phone to verify"
-    },
-    {
-      "name": "Taytay",
-      "mdrrmo": ["0917-125-4081"],
-      "bfp": ["0917-148-9964"], "bfpNote": "BFP-Taytay Fire Station (official BFP page listing)",
-      "pnp": [], "rhu": [],
-      "hospital": [],
-      "hospitalNote": "Northern Palawan Provincial Hospital (provincial, larger facility — CT scan capability per travel sources) — northernpph@palawan.gov.ph; phone to verify"
-    }
-  ],
-  "todo": [
-    "Hospital phone numbers for ~12 provincial hospitals (emails on file in hospitalNote — one request to PHO (048) 433-2721 / Dr. Faye Labrador completes this)",
-    "RHU / Municipal Health Office numbers for 20 municipalities — request list from PHO",
-    "ARCHIVED per project owner 2026-12-07: further BFP/PNP number hunting is NOT a priority. Rescue (MDRRMO/PDRRMO) + hospitals are the real snakebite response chain — BFP/PNP are mandated but rarely respond to this emergency type. Current partial BFP (9 towns) / PNP (3 towns) coverage is acceptable as backup contacts.",
-    "Confirm CDRRMO Puerto Princesa hotline with city hall",
-    "Confirm Magsaysay MDRRMO formatting; confirm Francisco F. Ponce de Leon Hospital municipality",
-    "QUALITY PASS BEFORE RELEASE: phone-verifier walkthrough of all numbers; verify which Bataraza facility the Rio Tuba numbers reach; confirm El Nido BFP number variants; reconfirm all numbers annually with Sagip Palawan (PDRRMO, 165)"
-  ]
+ "reviewStatus": "Compiled 2026-12-07. MDRRMO: Provincial Gov of Palawan (palawan.gov.ph/emergency). Hospitals: palawan.gov.ph/hospitals + PHO list + hospital sites. BFP/PNP: official station FB pages, LGU sites, user poster. DILG/LGU numbers intentionally EXCLUDED from the app (see docs/dilg_lgu_reference.json). RECONFIRM annually — numbers change.",
+ "provinceWide": [
+  {
+   "office": "Sagip Palawan (PDRRMO Rescue)",
+   "numbers": [
+    "165"
+   ],
+   "dial": [
+    "165"
+   ],
+   "source": "palawan_gov + project owner 2026-12-07",
+   "verified": true,
+   "note": "Provincial rescue hotline — now branded 'Sagip Palawan'"
+  },
+  {
+   "office": "Sagip Palawan (PDRRMO) mobile / EOC (community list)",
+   "numbers": [
+    "0917-134-2859",
+    "0917-119-7036",
+    "0909-877-9665"
+   ],
+   "dial": [
+    "09171342859",
+    "09171197036",
+    "09098779665"
+   ],
+   "source": "community",
+   "verified": false
+  },
+  {
+   "office": "Provincial Hospital (Ospital ng Palawan)",
+   "numbers": [
+    "169",
+    "(048) 433-2621",
+    "(048) 434-6864"
+   ],
+   "dial": [
+    "169",
+    "0484332621",
+    "0484346864"
+   ],
+   "source": "palawan_gov + DOH listing",
+   "verified": true
+  },
+  {
+   "office": "Palawan Adventist Hospital",
+   "numbers": [
+    "(048) 433-2156",
+    "(048) 433-2344",
+    "(048) 434-4666"
+   ],
+   "dial": [
+    "0484332156",
+    "0484332344",
+    "0484344666"
+   ],
+   "source": "palawan_gov + DOH listing",
+   "verified": true
+  },
+  {
+   "office": "MMG-CHP Cooperative Hospital",
+   "numbers": [
+    "(048) 433-6137",
+    "(048) 434-5580",
+    "(048) 434-3255"
+   ],
+   "dial": [
+    "0484336137",
+    "0484345580",
+    "0484343255"
+   ],
+   "source": "palawan_gov + DOH listing",
+   "verified": true
+  },
+  {
+   "office": "ACE Medical Center Palawan",
+   "numbers": [
+    "(048) 717-0019",
+    "0917-632-3103"
+   ],
+   "dial": [
+    "0487170019",
+    "09176323103"
+   ],
+   "source": "DOH hospital directory",
+   "verified": true,
+   "note": "Private hospital, Brgy. San Pedro, Puerto Princesa"
+  },
+  {
+   "office": "Philippine Red Cross Palawan",
+   "numbers": [
+    "(048) 433-6362",
+    "143"
+   ],
+   "dial": [
+    "0484336362",
+    "143"
+   ],
+   "source": "ppc_city",
+   "verified": true
+  },
+  {
+   "office": "Provincial Health Office",
+   "numbers": [
+    "(048) 433-2721"
+   ],
+   "dial": [
+    "0484332721"
+   ],
+   "source": "ppc_city",
+   "verified": true
+  },
+  {
+   "office": "Fire Department / BFP Palawan",
+   "numbers": [
+    "160",
+    "(048) 434-2076",
+    "(048) 433-2062"
+   ],
+   "dial": [
+    "160",
+    "0484342076",
+    "0484332062"
+   ],
+   "source": "palawan_gov",
+   "verified": true,
+   "note": "Backup contact — BFP rarely responds to snakebite"
+  },
+  {
+   "office": "Police Station (provincial)",
+   "numbers": [
+    "116",
+    "(048) 433-9826",
+    "(048) 433-9827"
+   ],
+   "dial": [
+    "116",
+    "0484339826",
+    "0484339827"
+   ],
+   "source": "palawan_gov",
+   "verified": true,
+   "note": "Backup contact"
+  },
+  {
+   "office": "Palawan Police Provincial Office (PalPPO)",
+   "numbers": [
+    "0917-677-2779"
+   ],
+   "dial": [
+    "09176772779"
+   ],
+   "source": "FB (Palawan Police Provincial Office)",
+   "verified": true,
+   "note": "Camp Higinio A. Mendoza Sr.; for emergencies dial 911"
+  },
+  {
+   "office": "KAAC Patrol",
+   "numbers": [
+    "117"
+   ],
+   "dial": [
+    "117"
+   ],
+   "source": "palawan_gov",
+   "verified": true
+  },
+  {
+   "office": "Philippine Coast Guard Palawan",
+   "numbers": [
+    "(048) 433-2974"
+   ],
+   "dial": [
+    "0484332974"
+   ],
+   "source": "palawan_gov",
+   "verified": true
+  },
+  {
+   "office": "WESCOM (AFP)",
+   "numbers": [
+    "(048) 433-2311",
+    "(048) 433-2411"
+   ],
+   "dial": [
+    "0484332311",
+    "0484332411"
+   ],
+   "source": "palawan_gov",
+   "verified": true
+  },
+  {
+   "office": "Naval Forces West",
+   "numbers": [
+    "(048) 433-2011",
+    "(048) 433-2801"
+   ],
+   "dial": [
+    "0484332011",
+    "0484332801"
+   ],
+   "source": "palawan_gov",
+   "verified": true
+  },
+  {
+   "office": "570th CTW, Philippine Air Force",
+   "numbers": [
+    "(048) 433-3991",
+    "(048) 433-8225"
+   ],
+   "dial": [
+    "0484333991",
+    "0484338225"
+   ],
+   "source": "palawan_gov",
+   "verified": true
+  }
+ ],
+ "puertoPrincesaCity": [
+  {
+   "office": "KAAC / Kilos Agad Action Center",
+   "numbers": [
+    "(048) 434-9426",
+    "(048) 433-5322"
+   ],
+   "dial": [
+    "0484349426",
+    "0484335322"
+   ],
+   "source": "ppc_city",
+   "verified": true
+  },
+  {
+   "office": "CDRRMO (City Disaster Office)",
+   "numbers": [
+    "0965-314-8399"
+   ],
+   "dial": [
+    "09653148399"
+   ],
+   "source": "community",
+   "verified": false,
+   "note": "Confirm with city hall"
+  },
+  {
+   "office": "BFP Puerto Princesa City Fire Station",
+   "numbers": [
+    "160",
+    "(048) 434-2076",
+    "(048) 433-0012",
+    "0925-707-7710",
+    "0977-855-1600"
+   ],
+   "dial": [
+    "160",
+    "0484342076",
+    "0484330012",
+    "09257077710",
+    "09778551600"
+   ],
+   "source": "ppc_city + PIA/PDN",
+   "verified": true
+  },
+  {
+   "office": "City Police Station",
+   "numbers": [
+    "166",
+    "(048) 434-9890",
+    "(048) 434-9889"
+   ],
+   "dial": [
+    "166",
+    "0484349890",
+    "0484349889"
+   ],
+   "source": "ppc_city",
+   "verified": true
+  },
+  {
+   "office": "Police Maritime",
+   "numbers": [
+    "(048) 433-3262"
+   ],
+   "dial": [
+    "0484333262"
+   ],
+   "source": "ppc_city",
+   "verified": true
+  },
+  {
+   "office": "City Health Office (CHO)",
+   "numbers": [
+    "(048) 434-6582",
+    "(048) 717-8084"
+   ],
+   "dial": [
+    "0484346582",
+    "0487178084"
+   ],
+   "source": "ppc_city",
+   "verified": true
+  }
+ ],
+ "municipalities": [
+  {
+   "name": "Aborlan",
+   "mdrrmo": [
+    "0977-810-0007",
+    "0912-120-2000"
+   ],
+   "bfp": [
+    "0949-821-6535",
+    "0915-603-1372",
+    "(048) 717-3600"
+   ],
+   "bfpNote": "Aborlan Fire Station (official FB page)",
+   "pnp": [],
+   "rhu": [],
+   "hospital": [],
+   "hospitalNote": "Aborlan Medicare Hospital (provincial) — aborlanmh@palawan.gov.ph; phone to verify"
+  },
+  {
+   "name": "Agutaya",
+   "mdrrmo": [
+    "0968-375-9069",
+    "0963-496-0390"
+   ],
+   "bfp": [],
+   "bfpNote": "Municipal Fire Prevention Office (LGU-run)",
+   "pnp": [],
+   "rhu": [],
+   "hospital": [],
+   "hospitalNote": "No hospital — nearest: Cuyo District Hospital or CSGH Culion (boat transfer)"
+  },
+  {
+   "name": "Araceli",
+   "mdrrmo": [
+    "0926-308-5827",
+    "0912-419-0079",
+    "0953-972-6368",
+    "0951-084-0126",
+    "0965-154-9969",
+    "0995-863-9637"
+   ],
+   "mdrrmoNote": "First two per provincial page; four more per Araceli eLGU site (MDRRMO/MHO/MAO block — split to confirm)",
+   "pnp": [
+    "0998-598-5852"
+   ],
+   "bfp": [
+    "0946-018-9788"
+   ],
+   "bfpNote": "Araceli eLGU website (official)",
+   "rhu": [
+    "0938-447-7568"
+   ],
+   "rhuNote": "MHO per eLGU website",
+   "hospital": [],
+   "hospitalNote": "Araceli-Dumaran District Hospital (provincial) — aracelidumarandh@palawan.gov.ph; phone to verify",
+   "pcg": [
+    "0967-897-0348"
+   ],
+   "pcgNote": "Coast Guard Sub-Station Araceli (eLGU website)"
+  },
+  {
+   "name": "Balabac",
+   "mdrrmo": [
+    "0951-084-0255"
+   ],
+   "bfp": [],
+   "bfpNote": "Municipal Fire Prevention Office (LGU-run)",
+   "pnp": [],
+   "rhu": [],
+   "hospital": [],
+   "hospitalNote": "Balabac District Hospital (provincial) — balabacdh@palawan.gov.ph; phone to verify"
+  },
+  {
+   "name": "Bataraza",
+   "mdrrmo": [
+    "0947-429-8055",
+    "0965-248-4467"
+   ],
+   "bfp": [],
+   "bfpNote": "FB page: 'Bfp Mimaropa Bataraza' — message for hotline",
+   "pnp": [],
+   "pnpNote": "FB page: 'Bataraza Municipal Police Station' (PCRBatarazaMps) — message for hotline",
+   "rhu": [],
+   "hospital": [
+    "(048) 750-2289",
+    "(048) 433-2652",
+    "0917-575-0134"
+   ],
+   "hospitalNote": "Bataraza District Hospital / Rio Tuba facility (Nickel Ave., Rio Tuba) — numbers per DOH directory, verify which facility"
+  },
+  {
+   "name": "Brooke's Point",
+   "mdrrmo": [
+    "0977-215-4818",
+    "0997-601-2870"
+   ],
+   "bfp": [
+    "0906-961-9527"
+   ],
+   "bfpNote": "BFP Brooke's Point Fire Station — official poster photographed by user (2026-12)",
+   "pnp": [],
+   "rhu": [],
+   "hospital": [
+    "0965-248-9260",
+    "0951-996-6879"
+   ],
+   "hospitalNote": "Southern Palawan Provincial Hospital, Brgy. Tubtub/Pangobilian — Level 1, 50 beds (numbers via Malasakit list + ClinicFinder — verify)"
+  },
+  {
+   "name": "Busuanga",
+   "mdrrmo": [
+    "0966-476-1174"
+   ],
+   "bfp": [],
+   "bfpNote": "FB page: 'Bfp Mimaropa Busuanga Fstn' — message for hotline",
+   "pnp": [],
+   "rhu": [],
+   "hospital": [],
+   "hospitalNote": "Francisco F. Ponce de Leon Hospital (provincial) is in this area — ffpdlh@palawan.gov.ph, phone to verify; CSGH Culion is the referral center"
+  },
+  {
+   "name": "Cagayancillo",
+   "mdrrmo": [
+    "0917-139-8622"
+   ],
+   "bfp": [],
+   "bfpNote": "Municipal Fire Prevention Office (LGU-run)",
+   "pnp": [],
+   "rhu": [],
+   "hospital": [],
+   "hospitalNote": "No hospital — nearest: Cuyo District Hospital (boat transfer)"
+  },
+  {
+   "name": "Coron",
+   "mdrrmo": [
+    "0930-750-4602",
+    "0995-678-1734",
+    "0995-394-3432",
+    "0921-718-4293"
+   ],
+   "bfp": [
+    "0998-434-6226",
+    "0915-603-1376"
+   ],
+   "bfpNote": "Coron Fire Station (official BFP FB page)",
+   "pnp": [],
+   "rhu": [],
+   "hospital": [],
+   "hospitalNote": "Coron District Hospital (provincial) — corondh@palawan.gov.ph, phone to verify; CSGH Culion for higher care"
+  },
+  {
+   "name": "Culion",
+   "mdrrmo": [
+    "0967-396-9828",
+    "0999-705-1595"
+   ],
+   "bfp": [],
+   "bfpNote": "FB page: 'Bfp Mimaropa Culion FStn' — message for hotline",
+   "pnp": [],
+   "rhu": [],
+   "hospital": [
+    "(048) 433-7743",
+    "0921-760-7239",
+    "0906-202-9640"
+   ],
+   "hospitalNote": "Culion Sanitarium & General Hospital (DOH, Level II, ICU/NICU) — the referral center for ALL Northern Palawan; OPD hotline 0920-102-1794"
+  },
+  {
+   "name": "Cuyo",
+   "mdrrmo": [
+    "0946-745-6403",
+    "0975-842-0041"
+   ],
+   "bfp": [],
+   "bfpNote": "Regular BFP fire station — ask via 'Bfp Mimaropa Cuyo' FB",
+   "pnp": [],
+   "rhu": [],
+   "hospital": [],
+   "hospitalNote": "Cuyo District Hospital (provincial) — cuyodh@palawan.gov.ph; phone to verify"
+  },
+  {
+   "name": "Dumaran",
+   "mdrrmo": [
+    "0905-339-8097",
+    "0970-144-5248"
+   ],
+   "bfp": [],
+   "bfpNote": "Municipal Fire Prevention Office (LGU-run)",
+   "pnp": [],
+   "rhu": [],
+   "hospital": [],
+   "hospitalNote": "Francisco F. Ponce de Leon Hospital (mainland Dumaran — CONFIRMED via PHO/palawan-news 2024) — ffpdlh@palawan.gov.ph; phone lead 0909-200-4879 (ClinicFinderPH — unverified)"
+  },
+  {
+   "name": "El Nido",
+   "mdrrmo": [
+    "0948-068-7540",
+    "0975-678-9599"
+   ],
+   "bfp": [
+    "0919-541-3371",
+    "(048) 723-0032"
+   ],
+   "bfpNote": "Two numbers in travel sources (Sep 2026) — verify with LGU",
+   "pnp": [
+    "0998-598-5864",
+    "(048) 723-0015"
+   ],
+   "pnpNote": "Travel sources — verify with PNP El Nido",
+   "rhu": [
+    "0998-569-4813"
+   ],
+   "rhuNote": "Municipal Health Office (travel source — verify)",
+   "hospital": [
+    "0915-837-4260"
+   ],
+   "hospitalNote": "El Nido Community Hospital (provincial), Brgy. Pasadeña — 24-hr ER (travel source — verify); serious cases referred to Taytay/CSGH/PPC"
+  },
+  {
+   "name": "Kalayaan",
+   "mdrrmo": [
+    "0948-405-9424"
+   ],
+   "bfp": [],
+   "pnp": [],
+   "rhu": [],
+   "hospital": [],
+   "hospitalNote": "No hospital — AFP/WESCOM medical facilities; evacuation via PCG"
+  },
+  {
+   "name": "Linapacan",
+   "mdrrmo": [
+    "0948-221-8889",
+    "0999-705-7538"
+   ],
+   "bfp": [],
+   "bfpNote": "FB page: 'Bfp Mimaropa Linapacan Mfpo' — message for hotline",
+   "pnp": [],
+   "rhu": [],
+   "hospital": [],
+   "hospitalNote": "No hospital — referral center: CSGH Culion (boat transfer)"
+  },
+  {
+   "name": "Magsaysay",
+   "mdrrmo": [
+    "0981-020-9271"
+   ],
+   "mdrrmoNote": "Published as '0981020-9271' — formatted 0981-020-9271; confirm with PDRRMO",
+   "bfp": [],
+   "bfpNote": "FB pages: 'Bfp Mimaropa Magsaysay Mfpo/FS' — message for hotline",
+   "pnp": [],
+   "rhu": [],
+   "hospital": [],
+   "hospitalNote": "No hospital — nearest: Cuyo District Hospital (boat transfer)"
+  },
+  {
+   "name": "Narra",
+   "mdrrmo": [
+    "0938-347-6080",
+    "0917-599-9811"
+   ],
+   "bfp": [],
+   "bfpNote": "FB page: 'Bfp Mimaropa Narra Fstn' (facebook.com/bfp.narra) — message for hotline",
+   "pnp": [],
+   "rhu": [],
+   "hospital": [],
+   "hospitalNote": "Narra Municipal Hospital (provincial) — narramh@palawan.gov.ph; phone to verify"
+  },
+  {
+   "name": "Quezon",
+   "mdrrmo": [
+    "0917-137-5223"
+   ],
+   "bfp": [],
+   "bfpNote": "Regular BFP fire station — ask via 'Bfp Mimaropa Quezon' FB",
+   "pnp": [],
+   "rhu": [],
+   "hospital": [],
+   "hospitalNote": "Quezon Medicare Hospital (provincial) — quezonmh@palawan.gov.ph; phone to verify"
+  },
+  {
+   "name": "Rizal",
+   "mdrrmo": [
+    "0999-993-8869",
+    "0946-430-7442"
+   ],
+   "bfp": [],
+   "bfpNote": "Municipal Fire Prevention Office (LGU-run)",
+   "pnp": [],
+   "rhu": [],
+   "hospital": [],
+   "hospitalNote": "Dr. Jose Rizal District Hospital (provincial) — rizaldh@palawan.gov.ph; phone to verify"
+  },
+  {
+   "name": "Roxas",
+   "mdrrmo": [
+    "0910-020-0456"
+   ],
+   "bfp": [],
+   "bfpNote": "Regular BFP fire station — ask via 'Bfp Mimaropa Roxas' FB",
+   "pnp": [],
+   "rhu": [],
+   "hospital": [],
+   "hospitalNote": "Roxas Medicare Hospital (provincial) — roxasmh@palawan.gov.ph; phone to verify"
+  },
+  {
+   "name": "San Vicente",
+   "mdrrmo": [
+    "0968-855-1869",
+    "0917-775-8805",
+    "0907-260-9932"
+   ],
+   "mdrrmoNote": "0968-855-1869 + rescue 0907-260-9932 per official LGU site (Nov 2026); 0917-775-8805 per provincial page",
+   "pnp": [
+    "0939-903-9192"
+   ],
+   "bfp": [
+    "0948-150-2176"
+   ],
+   "bfpNote": "BFP San Vicente (official LGU website)",
+   "rhu": [
+    "0998-988-0501",
+    "0917-112-6998"
+   ],
+   "rhuNote": "RHU/MHO (official LGU website + RHU FB)",
+   "hospital": [
+    "0981-073-4942"
+   ],
+   "hospitalNote": "San Vicente District Hospital (provincial) — official LGU website",
+   "pcg": [
+    "0995-554-9186"
+   ]
+  },
+  {
+   "name": "Sofronio Española",
+   "mdrrmo": [
+    "0935-700-0148",
+    "0963-397-0649"
+   ],
+   "bfp": [
+    "0961-728-3357",
+    "0915-603-1482"
+   ],
+   "bfpNote": "Directory listing — verify with LGU",
+   "pnp": [],
+   "rhu": [],
+   "hospital": [],
+   "hospitalNote": "Sofronio Española District Hospital (provincial) — s.espanoladh@palawan.gov.ph; phone to verify"
+  },
+  {
+   "name": "Taytay",
+   "mdrrmo": [
+    "0917-125-4081"
+   ],
+   "bfp": [
+    "0917-148-9964"
+   ],
+   "bfpNote": "BFP-Taytay Fire Station (official BFP page listing)",
+   "pnp": [],
+   "rhu": [],
+   "hospital": [],
+   "hospitalNote": "Northern Palawan Provincial Hospital (provincial, larger facility — CT scan capability per travel sources) — northernpph@palawan.gov.ph; phone to verify — ANIMAL BITE TREATMENT CENTER 0917-577-7100 (ClinicFinderPH — unverified)"
+  }
+ ],
+ "todo": [
+  "Hospital phone numbers for ~12 provincial hospitals (emails on file in hospitalNote — one request to PHO (048) 433-2721 / Dr. Faye Labrador completes this)",
+  "RHU / Municipal Health Office numbers for 20 municipalities — request list from PHO",
+  "ARCHIVED per project owner 2026-12-07: further BFP/PNP number hunting is NOT a priority. Rescue (MDRRMO/PDRRMO) + hospitals are the real snakebite response chain — BFP/PNP are mandated but rarely respond to this emergency type. Current partial BFP (9 towns) / PNP (3 towns) coverage is acceptable as backup contacts.",
+  "Confirm CDRRMO Puerto Princesa hotline with city hall",
+  "Confirm Magsaysay MDRRMO formatting; RESOLVED 2026-12-09: Ponce de Leon Hospital is on mainland Dumaran (PHO)",
+  "QUALITY PASS BEFORE RELEASE: phone-verifier walkthrough of all numbers; verify which Bataraza facility the Rio Tuba numbers reach; confirm El Nido BFP number variants; reconfirm all numbers annually with Sagip Palawan (PDRRMO, 165)"
+ ]
 }
