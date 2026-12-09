@@ -1,518 +1,744 @@
 {
-  "app": "Palawan Snake First Aid",
-  "contentVersion": "0.1-draft",
-  "reviewStatus": "DRAFT — pending review by Philippine Toxinology Society (PhiTonS) / medical reviewer / local herpetologist",
-  "taxonomyNote": "King cobra = Ophiophagus bungarus (Schlegel, 1837) per Das et al. 2024, Eur. J. Taxon. 961 (formerly O. hannah). Palawan spitting cobra = Naja sumatrana miolepis (Boulenger, 1896); some authorities use Naja miolepis (Shi et al. 2022; Ratnarathorn et al. 2023). Source species list: '03 SNAKES OF PALAWAN_' PDF, SAKA Mountaineering and Conservation Society.",
-  "groupLabels": {
-    "medically_significant": "Medically significant — bite is an emergency",
-    "mildly_venomous": "Mildly venomous — not dangerous to humans",
-    "non_venomous": "Non-venomous"
+ "app": "Palawan Snake First Aid",
+ "contentVersion": "0.1-draft",
+ "reviewStatus": "DRAFT — pending review by Philippine Toxinology Society (PhiTonS) / medical reviewer / local herpetologist",
+ "taxonomyNote": "King cobra = Ophiophagus bungarus (Schlegel, 1837) per Das et al. 2024, Eur. J. Taxon. 961 (formerly O. hannah). Palawan spitting cobra = Naja sumatrana miolepis (Boulenger, 1896); some authorities use Naja miolepis (Shi et al. 2022; Ratnarathorn et al. 2023). Source species list: '03 SNAKES OF PALAWAN_' PDF, SAKA Mountaineering and Conservation Society.",
+ "groupLabels": {
+  "medically_significant": "Medically significant — bite is an emergency",
+  "mildly_venomous": "Mildly venomous — not dangerous to humans",
+  "non_venomous": "Non-venomous"
+ },
+ "snakes": [
+  {
+   "id": "naja_miolepis",
+   "title": "Palawan Spitting Cobra",
+   "scientificName": "Naja sumatrana miolepis (Boulenger, 1896)",
+   "formerNames": [
+    "Naja naja miolepis",
+    "Naja miolepis (as full species)"
+   ],
+   "group": "medically_significant",
+   "venom": "Neurotoxic + cytotoxic + cardiotoxic; spits venom at the eyes",
+   "alsoKnownAs": [
+    "Palawan black spitting cobra",
+    "Equatorial spitting cobra (Palawan form)"
+   ],
+   "description": [
+    "Adults are jet black with a lighter head/hood area; juveniles show light crossbands and a chevron mark on the hood",
+    "Medium cobra, usually under 1.2 m; narrow hood with no spectacle mark",
+    "Can accurately spray venom at the eyes from several meters away when threatened"
+   ],
+   "size": "Up to about 1.5 m (usually under 1.2 m)",
+   "habitat": "Lowland farms, rice fields, grasslands, forest edges, and around houses; sea level to roughly 500 m",
+   "range": "Palawan and the Calamian Islands only in the Philippines (Sunda lineage)",
+   "fastFact": "The most commonly encountered venomous snake in Palawan's lowlands — it causes the most bites.",
+   "firstAidRef": "steps/cobra",
+   "photo": "sp-naja_miolepis.jpg",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Equatorial_spitting_cobra",
+    "https://palawanwildfrontier.blogspot.com/2019/11/palawan-black-spitting-cobra.html"
+   ],
+   "photoCredit": "Photo by -=pagong=- (Joey) — own field photo, used with the photographer's blessing."
   },
-  "snakes": [
-    {
-      "id": "naja_miolepis",
-      "title": "Palawan Spitting Cobra",
-      "scientificName": "Naja sumatrana miolepis (Boulenger, 1896)",
-      "formerNames": ["Naja naja miolepis", "Naja miolepis (as full species)"],
-      "group": "medically_significant",
-      "venom": "Neurotoxic + cytotoxic + cardiotoxic; spits venom at the eyes",
-      "alsoKnownAs": ["Palawan black spitting cobra", "Equatorial spitting cobra (Palawan form)"],
-      "description": [
-        "Adults are jet black with a lighter head/hood area; juveniles show light crossbands and a chevron mark on the hood",
-        "Medium cobra, usually under 1.2 m; narrow hood with no spectacle mark",
-        "Can accurately spray venom at the eyes from several meters away when threatened"
-      ],
-      "size": "Up to about 1.5 m (usually under 1.2 m)",
-      "habitat": "Lowland farms, rice fields, grasslands, forest edges, and around houses; sea level to roughly 500 m",
-      "range": "Palawan and the Calamian Islands only in the Philippines (Sunda lineage)",
-      "fastFact": "The most commonly encountered venomous snake in Palawan's lowlands — it causes the most bites.",
-      "firstAidRef": "steps/cobra",
-      "photo": "assets/images/naja_miolepis.jpg",
-      "sources": ["https://en.wikipedia.org/wiki/Equatorial_spitting_cobra", "https://palawanwildfrontier.blogspot.com/2019/11/palawan-black-spitting-cobra.html"]
-    },
-    {
-      "id": "ophiophagus_bungarus",
-      "title": "Sunda King Cobra",
-      "scientificName": "Ophiophagus bungarus (Schlegel, 1837)",
-      "formerNames": ["Ophiophagus hannah (old usage for Philippine populations)"],
-      "group": "medically_significant",
-      "venom": "Highly neurotoxic; very large venom yield",
-      "alsoKnownAs": ["King cobra", "Hamadryad"],
-      "description": [
-        "The world's longest venomous snake — adults commonly 3–4 m, rarely over 5 m",
-        "Dark body, often with faint light banding (more pronounced than the mainland species)",
-        "Eats other snakes; females build and guard nests",
-        "Hood is long and narrow compared with Naja cobras"
-      ],
-      "size": "3–5+ m",
-      "habitat": "Primary and secondary forest, forested mountains",
-      "range": "Sunda region: Malay Peninsula, Greater Sundas, and the southern Philippines including Palawan. (Luzon's king cobra is a separate species, Ophiophagus salvatana.)",
-      "fastFact": "A 2024 study split king cobras into four species — Palawan's is Ophiophagus bungarus.",
-      "firstAidRef": "steps/king_cobra",
-      "photo": "assets/images/ophiophagus_bungarus.jpg",
-      "sources": ["https://europeanjournaloftaxonomy.eu/index.php/ejt/article/view/2681", "https://www.nature.com/articles/d44151-024-00196-3"]
-    },
-    {
-      "id": "trimeresurus_schultzei",
-      "title": "Schultz's Pit Viper",
-      "scientificName": "Trimeresurus (Parias) schultzei (Griffin, 1909)",
-      "formerNames": [],
-      "group": "medically_significant",
-      "venom": "Hemotoxic — local tissue damage and blood-clotting problems",
-      "alsoKnownAs": ["Schultz's green pit viper"],
-      "description": [
-        "Bright green arboreal pit viper with a prehensile tail and heat-sensing pits between eye and nostril",
-        "Triangular head, red or orange eyes in many individuals",
-        "Sits motionless on branches — easy to miss against foliage"
-      ],
-      "size": "About 60–80 cm (verify)",
-      "habitat": "Forest trails and wooded areas from sea level to about 800 m; perches on branches and mossy trunks",
-      "range": "Endemic to Palawan and nearby islands (Balabac, Culion)",
-      "fastFact": "The most commonly encountered pit viper on Palawan mountain trails — its green camouflage is exactly why hikers get bitten.",
-      "firstAidRef": "steps/pit_viper",
-      "photo": "assets/images/trimeresurus_schultzei.jpg",
-      "sources": ["https://palawanwildfrontier.blogspot.com/2019/11/schultzs-pit-viper-spectacular-venomous_20.html"]
-    },
-    {
-      "id": "trimeresurus_flavomaculatus",
-      "title": "Philippine Pit Viper",
-      "scientificName": "Trimeresurus (Parias) flavomaculatus (Gray, 1842)",
-      "formerNames": [],
-      "group": "medically_significant",
-      "venom": "Hemotoxic — local tissue damage and blood-clotting problems",
-      "alsoKnownAs": ["Yellow-spotted pit viper"],
-      "description": [
-        "Stout-bodied pit viper with variable brown, olive or grey coloration and darker blotches, often yellow-edged",
-        "Triangular head with heat-sensing pits; mildly prehensile tail",
-        "Both arboreal and ground-dwelling"
-      ],
-      "size": "About 60–90 cm (verify)",
-      "habitat": "Forest edges, plantations, farms",
-      "range": "Widespread in the Philippines; recorded in Palawan (SAKA PDF) — confirm distribution map with a herpetologist",
-      "fastFact": "Bite effects can worsen for hours to days — keep photographing the swelling and return for follow-up.",
-      "firstAidRef": "steps/pit_viper",
-      "photo": "assets/images/trimeresurus_flavomaculatus.jpg",
-      "sources": ["https://pmc.ncbi.nlm.nih.gov/articles/PMC12031257/"]
-    },
-    {
-      "id": "tropidolaemus_subannulatus",
-      "title": "Wagler's Pit Viper",
-      "scientificName": "Tropidolaemus subannulatus (Schlegel, 1837)",
-      "formerNames": ["Often confused with Tropidolaemus wagleri / T. philippensis"],
-      "group": "medically_significant",
-      "venom": "Hemotoxic — local tissue damage and blood-clotting problems",
-      "alsoKnownAs": ["North Philippine pit viper"],
-      "description": [
-        "Stocky green or olive pit viper with dark crossbands; large-headed, heavy-bodied",
-        "Strongly arboreal — hangs on low branches waiting for prey",
-        "Males and females look quite different (females larger and more boldly marked)"
-      ],
-      "size": "Females up to about 1 m; males smaller (verify)",
-      "habitat": "Forest, plantations, gardens; low vegetation over trails and paths",
-      "range": "Philippines, incl. Palawan (SAKA PDF) — verify ID against T. philippensis",
-      "fastFact": "Its ambush posture on low branches beside trails is a classic hiker bite scenario.",
-      "firstAidRef": "steps/pit_viper",
-      "photo": "assets/images/tropidolaemus_subannulatus.jpg",
-      "sources": ["https://pmc.ncbi.nlm.nih.gov/articles/PMC12031257/"]
-    },
-    {
-      "id": "calliophis_bilineatus",
-      "title": "Two-lined Coral Snake",
-      "scientificName": "Calliophis bilineatus (Duméril, Bibron & Duméril, 1854)",
-      "formerNames": [],
-      "group": "medically_significant",
-      "venom": "Neurotoxic elapid",
-      "alsoKnownAs": ["Blue Malaysian coral snake (related species)"],
-      "description": [
-        "Small, slender elapid with a dark body and two pale longitudinal lines",
-        "Bright warning colors on head and tail; secretive, forest-floor species",
-        "Often mistaken for harmless wolf snakes — note the coral-snake color pattern"
-      ],
-      "size": "About 50–70 cm (verify)",
-      "habitat": "Forest floor, leaf litter, under logs",
-      "range": "Palawan (SAKA PDF) and Borneo region",
-      "fastFact": "Rarely encountered, but treat any coral-snake-colored snake as dangerous.",
-      "firstAidRef": "steps/coral_sea_krait",
-      "photo": "assets/images/calliophis_bilineatus.jpg",
-      "sources": ["03 SNAKES OF PALAWAN_ PDF (SAKA)"]
-    },
-    {
-      "id": "laticauda_semifasciata",
-      "title": "Chinese Sea Krait",
-      "scientificName": "Laticauda semifasciata (Reinwardt in Schlegel, 1837)",
-      "formerNames": [],
-      "group": "medically_significant",
-      "venom": "Highly neurotoxic",
-      "alsoKnownAs": ["Sea krait", "Banded sea krait (local usage)"],
-      "description": [
-        "Blue-grey body with broad black bands and a paddle-shaped tail for swimming",
-        "Comes ashore on rocks and islands to rest and lay eggs",
-        "Docile and usually bites only when handled or stepped on (fishing, gleaning)"
-      ],
-      "size": "About 75–120 cm",
-      "habitat": "Coral reefs, shallow coastal waters, rocky shores; sometimes found on beaches and boats",
-      "range": "Coastal Palawan and Philippine seas",
-      "fastFact": "Sea krait bites can look minor at first — systemic neurotoxicity may take hours to appear. Always seek care.",
-      "firstAidRef": "steps/coral_sea_krait",
-      "photo": "assets/images/laticauda_semifasciata.jpg",
-      "sources": ["03 SNAKES OF PALAWAN_ PDF (SAKA)"]
-    },
-
-    {
-      "id": "boiga_cynodon",
-      "title": "Dog-toothed Cat Snake",
-      "scientificName": "Boiga cynodon (Boie, 1827)",
-      "group": "mildly_venomous",
-      "venom": "Mildly venomous (rear-fanged) — not dangerous to humans",
-      "description": ["Slender, large-eyed snake with a blunt head and brown banded pattern", "Active at night in trees"],
-      "size": "Up to about 2 m",
-      "habitat": "Forest and wooded areas, arboreal",
-      "range": "Palawan and wider Southeast Asia",
-      "photo": "assets/images/boiga_cynodon.jpg",
-      "sources": ["03 SNAKES OF PALAWAN_ PDF (SAKA)"]
-    },
-    {
-      "id": "boiga_dendrophila",
-      "title": "Mangrove Snake",
-      "scientificName": "Boiga dendrophila multicincta",
-      "group": "mildly_venomous",
-      "venom": "Mildly venomous (rear-fanged) — painful bite, not dangerous",
-      "alsoKnownAs": ["Gold-ringed cat snake"],
-      "description": ["Glossy black with bright yellow crossbands", "Defensive when cornered — may bite readily"],
-      "size": "Up to about 2 m",
-      "habitat": "Mangroves, forests near water",
-      "range": "Palawan and wider Southeast Asia",
-      "photo": "assets/images/boiga_dendrophila.jpg",
-      "sources": ["03 SNAKES OF PALAWAN_ PDF (SAKA)"]
-    },
-    {
-      "id": "boiga_schultzei",
-      "title": "Schultz's Cat Snake",
-      "scientificName": "Boiga schultzei (per SAKA PDF — VERIFY ID)",
-      "group": "mildly_venomous",
-      "venom": "Mildly venomous (rear-fanged) — not dangerous to humans",
-      "description": ["Cat snake with large eyes and a slender body", "Identification to be confirmed with a herpetologist"],
-      "size": "About 1 m (verify)",
-      "habitat": "Forest (verify)",
-      "range": "Palawan (SAKA PDF)",
-      "photo": "assets/images/boiga_schultzei.jpg",
-      "sources": ["03 SNAKES OF PALAWAN_ PDF (SAKA)"]
-    },
-    {
-      "id": "ahaetulla_prasina",
-      "title": "Oriental Vine Snake",
-      "scientificName": "Ahaetulla prasina prasina",
-      "group": "mildly_venomous",
-      "venom": "Mildly venomous (rear-fanged) — not dangerous to humans",
-      "alsoKnownAs": ["Green vine snake"],
-      "description": ["Extremely slender bright green snake with a pointed snout", "Holds its head motionless like a vine"],
-      "size": "Up to about 1.8 m",
-      "habitat": "Bushes, gardens, forest edges",
-      "range": "Palawan and wider Southeast Asia",
-      "photo": "assets/images/ahaetulla_prasina.jpg",
-      "sources": ["03 SNAKES OF PALAWAN_ PDF (SAKA)"]
-    },
-    {
-      "id": "psammodynastes_pulverulentus",
-      "title": "Common Mock Viper",
-      "scientificName": "Psammodynastes pulverulentus (Boie, 1827)",
-      "group": "mildly_venomous",
-      "venom": "Mildly venomous (rear-fanged) — harmless to humans",
-      "description": ["Small, viper-looking snake with a broad triangular-looking head and dark mottled pattern", "Performs a fierce mock strike when threatened"],
-      "size": "About 45–60 cm",
-      "habitat": "Forest floor, leaf litter, gardens",
-      "range": "Palawan and wider Southeast Asia",
-      "fastFact": "Looks like a deadly viper and acts like one — but it's harmless. A great 'don't panic' ID case.",
-      "photo": "assets/images/psammodynastes_pulverulentus.jpg",
-      "sources": ["03 SNAKES OF PALAWAN_ PDF (SAKA)"]
-    },
-    {
-      "id": "chrysopelea_paradisi",
-      "title": "Paradise Tree Snake",
-      "scientificName": "Chrysopelea paradisi variabilis",
-      "group": "mildly_venomous",
-      "venom": "Mildly venomous (rear-fanged) — not dangerous to humans",
-      "alsoKnownAs": ["Paradise flying snake"],
-      "description": ["Black with bright yellow-green spots and a red-orange belly pattern", "Glides between trees by flattening its body"],
-      "size": "About 1–1.2 m",
-      "habitat": "Trees, forest edges, gardens",
-      "range": "Palawan and wider Southeast Asia",
-      "photo": "assets/images/chrysopelea_paradisi.jpg",
-      "sources": ["03 SNAKES OF PALAWAN_ PDF (SAKA)"]
-    },
-    {
-      "id": "dryophiops_rubescens",
-      "title": "Brown Whip Snake",
-      "scientificName": "Dryophiops rubescens (Gray, 1835)",
-      "group": "mildly_venomous",
-      "venom": "Mildly venomous (rear-fanged) — not dangerous to humans",
-      "description": ["Slender brown snake with keeled belly scales and a pointed head", "Active daytime forager in trees and bushes"],
-      "size": "Up to about 1 m",
-      "habitat": "Forest, plantations, shrubs",
-      "range": "Palawan and wider Southeast Asia",
-      "photo": "assets/images/dryophiops_rubescens.jpg",
-      "sources": ["03 SNAKES OF PALAWAN_ PDF (SAKA)"]
-    },
-    {
-      "id": "cerberus_schneiderii",
-      "title": "Dog-faced Water Snake",
-      "scientificName": "Cerberus schneiderii (Schlegel, 1837)",
-      "group": "mildly_venomous",
-      "venom": "Mildly venomous (rear-fanged) — harmless to humans",
-      "alsoKnownAs": ["Indo-Malayan dog-faced water snake", "Bakbak (local, verify)"],
-      "description": ["Grey-brown, rough-scaled water snake with a distinct dog-like snout", "Moves sideways over mud like a crab"],
-      "size": "About 60–100 cm",
-      "habitat": "Mangroves, mudflats, estuaries",
-      "range": "Palawan coasts and wider Southeast Asia",
-      "photo": "assets/images/cerberus_schneiderii.jpg",
-      "sources": ["03 SNAKES OF PALAWAN_ PDF (SAKA)"]
-    },
-    {
-      "id": "gerarda_prevostiana",
-      "title": "Gerard's Water Snake",
-      "scientificName": "Gerarda prevostiana (Eydoux & Gervais, 1837)",
-      "group": "mildly_venomous",
-      "venom": "Mildly venomous (rear-fanged, sea-snake relative) — harmless to humans",
-      "description": ["Small, blunt-headed water snake of muddy coasts", "Specializes in eating crabs"],
-      "size": "About 40–60 cm",
-      "habitat": "Mudflats, mangroves",
-      "range": "Palawan coasts and wider Southeast Asia",
-      "photo": "assets/images/gerarda_prevostiana.jpg",
-      "sources": ["03 SNAKES OF PALAWAN_ PDF (SAKA)"]
-    },
-    {
-      "id": "rhabdophis_chrysargos",
-      "title": "Speckled Keelback",
-      "scientificName": "Rhabdophis chrysargos (Schlegel, 1837)",
-      "group": "mildly_venomous",
-      "venom": "Mildly venomous (rear-fanged); some keelbacks store toxins from toads — avoid handling",
-      "description": ["Olive-brown with fine speckling and keeled scales", "Often near streams and damp places"],
-      "size": "About 60–90 cm",
-      "habitat": "Streams, damp forest, rice field edges",
-      "range": "Palawan and wider Southeast Asia",
-      "photo": "assets/images/rhabdophis_chrysargos.jpg",
-      "sources": ["03 SNAKES OF PALAWAN_ PDF (SAKA)"]
-    },
-
-    {
-      "id": "xenopeltis_unicolor",
-      "title": "Sunbeam Snake",
-      "scientificName": "Xenopeltis unicolor (Reinwardt in Boie, 1827)",
-      "group": "non_venomous",
-      "description": ["Glossy black snake that flashes iridescent rainbow colors in the light", "Burrowing snake of gardens and forest floor"],
-      "size": "Up to about 1 m",
-      "habitat": "Loose soil, gardens, forest floor",
-      "range": "Palawan and wider Southeast Asia",
-      "photo": "assets/images/xenopeltis_unicolor.jpg",
-      "sources": ["03 SNAKES OF PALAWAN_ PDF (SAKA)"]
-    },
-    {
-      "id": "aplopeltura_boa",
-      "title": "Blunt-headed Slug-eating Snake",
-      "scientificName": "Aplopeltura boa (Boie, 1828)",
-      "group": "non_venomous",
-      "description": ["Very slender with a stubby blunt head and big eyes", "Eats slugs and snails"],
-      "size": "About 60–80 cm",
-      "habitat": "Forest, gardens",
-      "range": "Palawan and wider Southeast Asia",
-      "photo": "assets/images/aplopeltura_boa.jpg",
-      "sources": ["03 SNAKES OF PALAWAN_ PDF (SAKA)"]
-    },
-    {
-      "id": "calamaria_palawanensis",
-      "title": "Palawan Reed Snake",
-      "scientificName": "Calamaria palawanensis",
-      "group": "non_venomous",
-      "description": ["Tiny, glossy burrowing snake", "Harmless; often turned up in gardens and leaf litter"],
-      "size": "About 20–30 cm",
-      "habitat": "Soil, leaf litter",
-      "range": "Palawan (endemic)",
-      "photo": "assets/images/calamaria_palawanensis.jpg",
-      "sources": ["03 SNAKES OF PALAWAN_ PDF (SAKA)"]
-    },
-    {
-      "id": "calamaria_virgulata",
-      "title": "Dwarf Reed Snake",
-      "scientificName": "Calamaria virgulata",
-      "group": "non_venomous",
-      "description": ["Small burrowing snake with a pale collar pattern", "Harmless"],
-      "size": "About 20–30 cm",
-      "habitat": "Soil, leaf litter",
-      "range": "Palawan (SAKA PDF)",
-      "photo": "assets/images/calamaria_virgulata.jpg",
-      "sources": ["03 SNAKES OF PALAWAN_ PDF (SAKA)"]
-    },
-    {
-      "id": "coelognathus_philippinus",
-      "title": "Philippine Rat Snake",
-      "scientificName": "Coelognathus philippinus",
-      "group": "non_venomous",
-      "description": ["Fast, alert snake, yellowish-brown with dark head streaks", "Excellent rodent controller — good neighbor"],
-      "size": "Up to about 2 m",
-      "habitat": "Farms, fields, forest edges",
-      "range": "Philippines incl. Palawan",
-      "photo": "assets/images/coelognathus_philippinus.jpg",
-      "sources": ["03 SNAKES OF PALAWAN_ PDF (SAKA)"]
-    },
-    {
-      "id": "dendrelaphis_caudolineatus",
-      "title": "Striped Bronzeback",
-      "scientificName": "Dendrelaphis caudolineatus caudolineatus",
-      "group": "non_venomous",
-      "description": ["Slender bronze-and-black striped tree snake", "Extremely fast; hunts lizards in daylight"],
-      "size": "Up to about 1 m",
-      "habitat": "Trees, bushes, gardens",
-      "range": "Palawan (SAKA PDF)",
-      "photo": "assets/images/dendrelaphis_caudolineatus.jpg",
-      "sources": ["03 SNAKES OF PALAWAN_ PDF (SAKA)"]
-    },
-    {
-      "id": "dendrelaphis_levitoni",
-      "title": "Leviton's Bronzeback",
-      "scientificName": "Dendrelaphis levitoni (VERIFY)",
-      "group": "non_venomous",
-      "description": ["Slender green-bronze tree snake", "Harmless; hunts in daylight"],
-      "size": "Up to about 1 m",
-      "habitat": "Trees, forest edge",
-      "range": "Philippines incl. Palawan (SAKA PDF)",
-      "photo": "assets/images/dendrelaphis_levitoni.jpg",
-      "sources": ["03 SNAKES OF PALAWAN_ PDF (SAKA)"]
-    },
-    {
-      "id": "dendrelaphis_marenae",
-      "title": "Bronzeback Tree Snake",
-      "scientificName": "Dendrelaphis marenae (per SAKA PDF — VERIFY ID)",
-      "group": "non_venomous",
-      "description": ["Slender bronze tree snake", "Harmless"],
-      "size": "Up to about 1 m",
-      "habitat": "Trees, forest edge",
-      "range": "Palawan (SAKA PDF)",
-      "photo": "assets/images/dendrelaphis_marenae.jpg",
-      "sources": ["03 SNAKES OF PALAWAN_ PDF (SAKA)"]
-    },
-    {
-      "id": "dendrelaphis_philippinensis",
-      "title": "Philippine Bronzeback",
-      "scientificName": "Dendrelaphis philippinensis",
-      "group": "non_venomous",
-      "description": ["Slender bronze tree snake with a pale underside", "Harmless; extremely fast"],
-      "size": "Up to about 1.2 m",
-      "habitat": "Trees, gardens, forest edge",
-      "range": "Philippines incl. Palawan",
-      "photo": "assets/images/dendrelaphis_philippinensis.jpg",
-      "sources": ["03 SNAKES OF PALAWAN_ PDF (SAKA)"]
-    },
-    {
-      "id": "lycodon_sealei",
-      "title": "Seale's Wolf Snake",
-      "scientificName": "Lycodon sealei",
-      "group": "non_venomous",
-      "description": ["Small dark snake with pale bands", "Harmless; often enters houses hunting geckos"],
-      "size": "About 40–60 cm",
-      "habitat": "Houses, gardens, forest floor",
-      "range": "Palawan (SAKA PDF)",
-      "photo": "assets/images/lycodon_sealei.jpg",
-      "sources": ["03 SNAKES OF PALAWAN_ PDF (SAKA)"]
-    },
-    {
-      "id": "dryocalamus_philippinus",
-      "title": "Philippine Barred Wolf Snake",
-      "scientificName": "Dryocalamus philippinus",
-      "group": "non_venomous",
-      "description": ["Slender black-and-white banded snake", "Harmless"],
-      "size": "About 40–60 cm",
-      "habitat": "Forest floor, gardens",
-      "range": "Philippines incl. Palawan",
-      "photo": "assets/images/dryocalamus_philippinus.jpg",
-      "sources": ["03 SNAKES OF PALAWAN_ PDF (SAKA)"]
-    },
-    {
-      "id": "lycodon_capucinus",
-      "title": "Common Wolf Snake",
-      "scientificName": "Lycodon capucinus",
-      "group": "non_venomous",
-      "description": ["Brown snake with pale speckles; slightly flattened head", "Harmless; the most common house snake in the Philippines"],
-      "size": "About 50–70 cm",
-      "habitat": "Houses, gardens, plantations",
-      "range": "Philippines incl. Palawan",
-      "fastFact": "Often mistaken for a venomous snake and killed — it's one of the most beneficial house snakes around.",
-      "photo": "assets/images/lycodon_capucinus.jpg",
-      "sources": ["03 SNAKES OF PALAWAN_ PDF (SAKA)"]
-    },
-    {
-      "id": "gonyosoma_oxycephalum",
-      "title": "Red-tailed Green Rat Snake",
-      "scientificName": "Gonyosoma oxycephalum",
-      "group": "non_venomous",
-      "description": ["Brilliant green with a red tail and a dark eye-stripe", "Beautiful arboreal snake; may bite if handled"],
-      "size": "Up to about 2 m",
-      "habitat": "Trees, forest, plantations",
-      "range": "Palawan and wider Southeast Asia",
-      "photo": "assets/images/gonyosoma_oxycephalum.jpg",
-      "sources": ["03 SNAKES OF PALAWAN_ PDF (SAKA)"]
-    },
-    {
-      "id": "indotyphlops_braminus",
-      "title": "Brahminy Blind Snake",
-      "scientificName": "Indotyphlops braminus",
-      "group": "non_venomous",
-      "alsoKnownAs": ["Flowerpot snake"],
-      "description": ["Tiny shiny black 'worm' snake with tiny eyes", "Often found in potted plants; all individuals are female"],
-      "size": "About 10–15 cm",
-      "habitat": "Soil, potting soil, gardens",
-      "range": "Worldwide tropics incl. Palawan",
-      "photo": "assets/images/indotyphlops_braminus.jpg",
-      "sources": ["03 SNAKES OF PALAWAN_ PDF (SAKA)"]
-    },
-    {
-      "id": "oligodon_notospilus",
-      "title": "Kukri Snake",
-      "scientificName": "Oligodon notospilus",
-      "group": "non_venomous",
-      "description": ["Small brown snake with dark saddles; named for blade-like rear teeth", "Harmless to humans; eats lizard eggs"],
-      "size": "About 30–45 cm",
-      "habitat": "Forest floor, leaf litter",
-      "range": "Philippines incl. Palawan (SAKA PDF)",
-      "photo": "assets/images/oligodon_notospilus.jpg",
-      "sources": ["03 SNAKES OF PALAWAN_ PDF (SAKA)"]
-    },
-    {
-      "id": "oligodon_perkinsi",
-      "title": "Perkins' Kukri Snake",
-      "scientificName": "Oligodon perkinsi",
-      "group": "non_venomous",
-      "description": ["Small kukri snake with banding", "Harmless"],
-      "size": "About 30–45 cm",
-      "habitat": "Forest floor, leaf litter",
-      "range": "Palawan (SAKA PDF)",
-      "photo": "assets/images/oligodon_perkinsi.jpg",
-      "sources": ["03 SNAKES OF PALAWAN_ PDF (SAKA)"]
-    },
-    {
-      "id": "ptyas_carinata",
-      "title": "Giant Rat Snake",
-      "scientificName": "Ptyas carinata",
-      "group": "non_venomous",
-      "alsoKnownAs": ["Oriental rat snake"],
-      "description": ["Very large olive-brown snake with keeled scales", "Non-venomous but may stand tall and strike if cornered — impressive, harmless"],
-      "size": "Up to about 3 m",
-      "habitat": "Farms, fields, forest edges",
-      "range": "Palawan and wider Southeast Asia",
-      "photo": "assets/images/ptyas_carinata.jpg",
-      "sources": ["03 SNAKES OF PALAWAN_ PDF (SAKA)"]
-    },
-    {
-      "id": "malayopython_reticulatus",
-      "title": "Reticulated Python",
-      "scientificName": "Malayopython reticulatus",
-      "group": "non_venomous",
-      "description": ["The world's longest snake; net-like brown-olive pattern", "Constrictor; non-venomous but powerful — keep distance and call for help"],
-      "size": "Commonly 3–6 m; record over 8 m",
-      "habitat": "Forest, farmland, near water; sometimes around houses and livestock",
-      "range": "Palawan and wider Southeast Asia",
-      "fastFact": "Non-venomous, but large individuals require trained responders to relocate — call 911 or the local wildlife office.",
-      "photo": "assets/images/malayopython_reticulatus.jpg",
-      "sources": ["03 SNAKES OF PALAWAN_ PDF (SAKA)"]
-    }
-  ]
+  {
+   "id": "ophiophagus_bungarus",
+   "title": "Sunda King Cobra",
+   "scientificName": "Ophiophagus bungarus (Schlegel, 1837)",
+   "formerNames": [
+    "Ophiophagus hannah (old usage for Philippine populations)"
+   ],
+   "group": "medically_significant",
+   "venom": "Highly neurotoxic; very large venom yield",
+   "alsoKnownAs": [
+    "King cobra",
+    "Hamadryad"
+   ],
+   "description": [
+    "The world's longest venomous snake — adults commonly 3–4 m, rarely over 5 m",
+    "Dark body, often with faint light banding (more pronounced than the mainland species)",
+    "Eats other snakes; females build and guard nests",
+    "Hood is long and narrow compared with Naja cobras"
+   ],
+   "size": "3–5+ m",
+   "habitat": "Primary and secondary forest, forested mountains",
+   "range": "Sunda region: Malay Peninsula, Greater Sundas, and the southern Philippines including Palawan. (Luzon's king cobra is a separate species, Ophiophagus salvatana.)",
+   "fastFact": "A 2024 study split king cobras into four species — Palawan's is Ophiophagus bungarus.",
+   "firstAidRef": "steps/king_cobra",
+   "photo": null,
+   "sources": [
+    "https://europeanjournaloftaxonomy.eu/index.php/ejt/article/view/2681",
+    "https://www.nature.com/articles/d44151-024-00196-3"
+   ],
+   "photoCredit": "Photo needed — the catalog photo was labeled Ophiophagus hannah (India), which does not match this taxon (Ophiophagus bungarus, Sunda King Cobra)."
+  },
+  {
+   "id": "trimeresurus_schultzei",
+   "title": "Schultz's Pit Viper",
+   "scientificName": "Trimeresurus (Parias) schultzei (Griffin, 1909)",
+   "formerNames": [],
+   "group": "medically_significant",
+   "venom": "Hemotoxic — local tissue damage and blood-clotting problems",
+   "alsoKnownAs": [
+    "Schultz's green pit viper"
+   ],
+   "description": [
+    "Bright green arboreal pit viper with a prehensile tail and heat-sensing pits between eye and nostril",
+    "Triangular head, red or orange eyes in many individuals",
+    "Sits motionless on branches — easy to miss against foliage"
+   ],
+   "size": "About 60–80 cm (verify)",
+   "habitat": "Forest trails and wooded areas from sea level to about 800 m; perches on branches and mossy trunks",
+   "range": "Endemic to Palawan and nearby islands (Balabac, Culion)",
+   "fastFact": "The most commonly encountered pit viper on Palawan mountain trails — its green camouflage is exactly why hikers get bitten.",
+   "firstAidRef": "steps/pit_viper",
+   "photo": "sp-trimeresurus_schultzei.jpg",
+   "sources": [
+    "https://palawanwildfrontier.blogspot.com/2019/11/schultzs-pit-viper-spectacular-venomous_20.html"
+   ],
+   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome."
+  },
+  {
+   "id": "trimeresurus_flavomaculatus",
+   "title": "Philippine Pit Viper",
+   "scientificName": "Trimeresurus (Parias) flavomaculatus (Gray, 1842)",
+   "formerNames": [],
+   "group": "medically_significant",
+   "venom": "Hemotoxic — local tissue damage and blood-clotting problems",
+   "alsoKnownAs": [
+    "Yellow-spotted pit viper"
+   ],
+   "description": [
+    "Stout-bodied pit viper with variable brown, olive or grey coloration and darker blotches, often yellow-edged",
+    "Triangular head with heat-sensing pits; mildly prehensile tail",
+    "Both arboreal and ground-dwelling"
+   ],
+   "size": "About 60–90 cm (verify)",
+   "habitat": "Forest edges, plantations, farms",
+   "range": "Widespread in the Philippines; recorded in Palawan (SAKA PDF) — confirm distribution map with a herpetologist",
+   "fastFact": "Bite effects can worsen for hours to days — keep photographing the swelling and return for follow-up.",
+   "firstAidRef": "steps/pit_viper",
+   "photo": "sp-trimeresurus_flavomaculatus.jpg",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC12031257/"
+   ],
+   "photoCredit": "Internet source (compiled in the SAKA PDF) — © William W. Lamar as marked; photographer permission pending — replacement welcome."
+  },
+  {
+   "id": "tropidolaemus_subannulatus",
+   "title": "Wagler's Pit Viper",
+   "scientificName": "Tropidolaemus subannulatus (Schlegel, 1837)",
+   "formerNames": [
+    "Often confused with Tropidolaemus wagleri / T. philippensis"
+   ],
+   "group": "medically_significant",
+   "venom": "Hemotoxic — local tissue damage and blood-clotting problems",
+   "alsoKnownAs": [
+    "North Philippine pit viper"
+   ],
+   "description": [
+    "Stocky green or olive pit viper with dark crossbands; large-headed, heavy-bodied",
+    "Strongly arboreal — hangs on low branches waiting for prey",
+    "Males and females look quite different (females larger and more boldly marked)"
+   ],
+   "size": "Females up to about 1 m; males smaller (verify)",
+   "habitat": "Forest, plantations, gardens; low vegetation over trails and paths",
+   "range": "Philippines, incl. Palawan (SAKA PDF) — verify ID against T. philippensis",
+   "fastFact": "Its ambush posture on low branches beside trails is a classic hiker bite scenario.",
+   "firstAidRef": "steps/pit_viper",
+   "photo": "sp-tropidolaemus_subannulatus.jpg",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC12031257/"
+   ],
+   "photoCredit": "Internet source (compiled in the SAKA PDF) — © William W. Lamar as marked (Borneo specimen); permission pending — replacement welcome."
+  },
+  {
+   "id": "calliophis_bilineatus",
+   "title": "Two-lined Coral Snake",
+   "scientificName": "Calliophis bilineatus (Duméril, Bibron & Duméril, 1854)",
+   "formerNames": [],
+   "group": "medically_significant",
+   "venom": "Neurotoxic elapid",
+   "alsoKnownAs": [
+    "Blue Malaysian coral snake (related species)"
+   ],
+   "description": [
+    "Small, slender elapid with a dark body and two pale longitudinal lines",
+    "Bright warning colors on head and tail; secretive, forest-floor species",
+    "Often mistaken for harmless wolf snakes — note the coral-snake color pattern"
+   ],
+   "size": "About 50–70 cm (verify)",
+   "habitat": "Forest floor, leaf litter, under logs",
+   "range": "Palawan (SAKA PDF) and Borneo region",
+   "fastFact": "Rarely encountered, but treat any coral-snake-colored snake as dangerous.",
+   "firstAidRef": "steps/coral_sea_krait",
+   "photo": "sp-calliophis_bilineatus.jpg",
+   "sources": [
+    "03 SNAKES OF PALAWAN_ PDF (SAKA)"
+   ],
+   "photoCredit": "Internet source (compiled in the SAKA PDF) — © L. Villegas / Reptile & Amphibian Database Philippines as marked; permission pending — replacement welcome."
+  },
+  {
+   "id": "laticauda_semifasciata",
+   "title": "Chinese Sea Krait",
+   "scientificName": "Laticauda semifasciata (Reinwardt in Schlegel, 1837)",
+   "formerNames": [],
+   "group": "medically_significant",
+   "venom": "Highly neurotoxic",
+   "alsoKnownAs": [
+    "Sea krait",
+    "Banded sea krait (local usage)"
+   ],
+   "description": [
+    "Blue-grey body with broad black bands and a paddle-shaped tail for swimming",
+    "Comes ashore on rocks and islands to rest and lay eggs",
+    "Docile and usually bites only when handled or stepped on (fishing, gleaning)"
+   ],
+   "size": "About 75–120 cm",
+   "habitat": "Coral reefs, shallow coastal waters, rocky shores; sometimes found on beaches and boats",
+   "range": "Coastal Palawan and Philippine seas",
+   "fastFact": "Sea krait bites can look minor at first — systemic neurotoxicity may take hours to appear. Always seek care.",
+   "firstAidRef": "steps/coral_sea_krait",
+   "photo": "sp-laticauda_semifasciata.jpg",
+   "sources": [
+    "03 SNAKES OF PALAWAN_ PDF (SAKA)"
+   ],
+   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome."
+  },
+  {
+   "id": "boiga_cynodon",
+   "title": "Dog-toothed Cat Snake",
+   "scientificName": "Boiga cynodon (Boie, 1827)",
+   "group": "mildly_venomous",
+   "venom": "Mildly venomous (rear-fanged) — not dangerous to humans",
+   "description": [
+    "Slender, large-eyed snake with a blunt head and brown banded pattern",
+    "Active at night in trees"
+   ],
+   "size": "Up to about 2 m",
+   "habitat": "Forest and wooded areas, arboreal",
+   "range": "Palawan and wider Southeast Asia",
+   "photo": "sp-boiga_cynodon.jpg",
+   "sources": [
+    "03 SNAKES OF PALAWAN_ PDF (SAKA)"
+   ],
+   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome."
+  },
+  {
+   "id": "boiga_dendrophila",
+   "title": "Mangrove Snake",
+   "scientificName": "Boiga dendrophila multicincta",
+   "group": "mildly_venomous",
+   "venom": "Mildly venomous (rear-fanged) — painful bite, not dangerous",
+   "alsoKnownAs": [
+    "Gold-ringed cat snake"
+   ],
+   "description": [
+    "Glossy black with bright yellow crossbands",
+    "Defensive when cornered — may bite readily"
+   ],
+   "size": "Up to about 2 m",
+   "habitat": "Mangroves, forests near water",
+   "range": "Palawan and wider Southeast Asia",
+   "photo": "sp-boiga_dendrophila.jpg",
+   "sources": [
+    "03 SNAKES OF PALAWAN_ PDF (SAKA)"
+   ],
+   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome."
+  },
+  {
+   "id": "boiga_schultzei",
+   "title": "Schultz's Cat Snake",
+   "scientificName": "Boiga schultzei (per SAKA PDF — VERIFY ID)",
+   "group": "mildly_venomous",
+   "venom": "Mildly venomous (rear-fanged) — not dangerous to humans",
+   "description": [
+    "Cat snake with large eyes and a slender body",
+    "Identification to be confirmed with a herpetologist"
+   ],
+   "size": "About 1 m (verify)",
+   "habitat": "Forest (verify)",
+   "range": "Palawan (SAKA PDF)",
+   "photo": "sp-boiga_schultzei.jpg",
+   "sources": [
+    "03 SNAKES OF PALAWAN_ PDF (SAKA)"
+   ],
+   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome."
+  },
+  {
+   "id": "ahaetulla_prasina",
+   "title": "Oriental Vine Snake",
+   "scientificName": "Ahaetulla prasina prasina",
+   "group": "mildly_venomous",
+   "venom": "Mildly venomous (rear-fanged) — not dangerous to humans",
+   "alsoKnownAs": [
+    "Green vine snake"
+   ],
+   "description": [
+    "Extremely slender bright green snake with a pointed snout",
+    "Holds its head motionless like a vine"
+   ],
+   "size": "Up to about 1.8 m",
+   "habitat": "Bushes, gardens, forest edges",
+   "range": "Palawan and wider Southeast Asia",
+   "photo": "sp-ahaetulla_prasina.jpg",
+   "sources": [
+    "03 SNAKES OF PALAWAN_ PDF (SAKA)"
+   ],
+   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome."
+  },
+  {
+   "id": "psammodynastes_pulverulentus",
+   "title": "Common Mock Viper",
+   "scientificName": "Psammodynastes pulverulentus (Boie, 1827)",
+   "group": "mildly_venomous",
+   "venom": "Mildly venomous (rear-fanged) — harmless to humans",
+   "description": [
+    "Small, viper-looking snake with a broad triangular-looking head and dark mottled pattern",
+    "Performs a fierce mock strike when threatened"
+   ],
+   "size": "About 45–60 cm",
+   "habitat": "Forest floor, leaf litter, gardens",
+   "range": "Palawan and wider Southeast Asia",
+   "fastFact": "Looks like a deadly viper and acts like one — but it's harmless. A great 'don't panic' ID case.",
+   "photo": "sp-psammodynastes_pulverulentus.jpg",
+   "sources": [
+    "03 SNAKES OF PALAWAN_ PDF (SAKA)"
+   ],
+   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome."
+  },
+  {
+   "id": "chrysopelea_paradisi",
+   "title": "Paradise Tree Snake",
+   "scientificName": "Chrysopelea paradisi variabilis",
+   "group": "mildly_venomous",
+   "venom": "Mildly venomous (rear-fanged) — not dangerous to humans",
+   "alsoKnownAs": [
+    "Paradise flying snake"
+   ],
+   "description": [
+    "Black with bright yellow-green spots and a red-orange belly pattern",
+    "Glides between trees by flattening its body"
+   ],
+   "size": "About 1–1.2 m",
+   "habitat": "Trees, forest edges, gardens",
+   "range": "Palawan and wider Southeast Asia",
+   "photo": "sp-chrysopelea_paradisi.jpg",
+   "sources": [
+    "03 SNAKES OF PALAWAN_ PDF (SAKA)"
+   ],
+   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome."
+  },
+  {
+   "id": "dryophiops_rubescens",
+   "title": "Brown Whip Snake",
+   "scientificName": "Dryophiops rubescens (Gray, 1835)",
+   "group": "mildly_venomous",
+   "venom": "Mildly venomous (rear-fanged) — not dangerous to humans",
+   "description": [
+    "Slender brown snake with keeled belly scales and a pointed head",
+    "Active daytime forager in trees and bushes"
+   ],
+   "size": "Up to about 1 m",
+   "habitat": "Forest, plantations, shrubs",
+   "range": "Palawan and wider Southeast Asia",
+   "photo": "sp-dryophiops_rubescens.jpg",
+   "sources": [
+    "03 SNAKES OF PALAWAN_ PDF (SAKA)"
+   ],
+   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome."
+  },
+  {
+   "id": "cerberus_schneiderii",
+   "title": "Dog-faced Water Snake",
+   "scientificName": "Cerberus schneiderii (Schlegel, 1837)",
+   "group": "mildly_venomous",
+   "venom": "Mildly venomous (rear-fanged) — harmless to humans",
+   "alsoKnownAs": [
+    "Indo-Malayan dog-faced water snake",
+    "Bakbak (local, verify)"
+   ],
+   "description": [
+    "Grey-brown, rough-scaled water snake with a distinct dog-like snout",
+    "Moves sideways over mud like a crab"
+   ],
+   "size": "About 60–100 cm",
+   "habitat": "Mangroves, mudflats, estuaries",
+   "range": "Palawan coasts and wider Southeast Asia",
+   "photo": "sp-cerberus_schneiderii.jpg",
+   "sources": [
+    "03 SNAKES OF PALAWAN_ PDF (SAKA)"
+   ],
+   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome."
+  },
+  {
+   "id": "gerarda_prevostiana",
+   "title": "Gerard's Water Snake",
+   "scientificName": "Gerarda prevostiana (Eydoux & Gervais, 1837)",
+   "group": "mildly_venomous",
+   "venom": "Mildly venomous (rear-fanged, sea-snake relative) — harmless to humans",
+   "description": [
+    "Small, blunt-headed water snake of muddy coasts",
+    "Specializes in eating crabs"
+   ],
+   "size": "About 40–60 cm",
+   "habitat": "Mudflats, mangroves",
+   "range": "Palawan coasts and wider Southeast Asia",
+   "photo": "sp-gerarda_prevostiana.jpg",
+   "sources": [
+    "03 SNAKES OF PALAWAN_ PDF (SAKA)"
+   ],
+   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome."
+  },
+  {
+   "id": "rhabdophis_chrysargos",
+   "title": "Speckled Keelback",
+   "scientificName": "Rhabdophis chrysargos (Schlegel, 1837)",
+   "group": "mildly_venomous",
+   "venom": "Mildly venomous (rear-fanged); some keelbacks store toxins from toads — avoid handling",
+   "description": [
+    "Olive-brown with fine speckling and keeled scales",
+    "Often near streams and damp places"
+   ],
+   "size": "About 60–90 cm",
+   "habitat": "Streams, damp forest, rice field edges",
+   "range": "Palawan and wider Southeast Asia",
+   "photo": "sp-rhabdophis_chrysargos.jpg",
+   "sources": [
+    "03 SNAKES OF PALAWAN_ PDF (SAKA)"
+   ],
+   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome."
+  },
+  {
+   "id": "xenopeltis_unicolor",
+   "title": "Sunbeam Snake",
+   "scientificName": "Xenopeltis unicolor (Reinwardt in Boie, 1827)",
+   "group": "non_venomous",
+   "description": [
+    "Glossy black snake that flashes iridescent rainbow colors in the light",
+    "Burrowing snake of gardens and forest floor"
+   ],
+   "size": "Up to about 1 m",
+   "habitat": "Loose soil, gardens, forest floor",
+   "range": "Palawan and wider Southeast Asia",
+   "photo": "sp-xenopeltis_unicolor.jpg",
+   "sources": [
+    "03 SNAKES OF PALAWAN_ PDF (SAKA)"
+   ],
+   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome."
+  },
+  {
+   "id": "aplopeltura_boa",
+   "title": "Blunt-headed Slug-eating Snake",
+   "scientificName": "Aplopeltura boa (Boie, 1828)",
+   "group": "non_venomous",
+   "description": [
+    "Very slender with a stubby blunt head and big eyes",
+    "Eats slugs and snails"
+   ],
+   "size": "About 60–80 cm",
+   "habitat": "Forest, gardens",
+   "range": "Palawan and wider Southeast Asia",
+   "photo": "sp-aplopeltura_boa.jpg",
+   "sources": [
+    "03 SNAKES OF PALAWAN_ PDF (SAKA)"
+   ],
+   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome."
+  },
+  {
+   "id": "calamaria_palawanensis",
+   "title": "Palawan Reed Snake",
+   "scientificName": "Calamaria palawanensis",
+   "group": "non_venomous",
+   "description": [
+    "Tiny, glossy burrowing snake",
+    "Harmless; often turned up in gardens and leaf litter"
+   ],
+   "size": "About 20–30 cm",
+   "habitat": "Soil, leaf litter",
+   "range": "Palawan (endemic)",
+   "photo": "sp-calamaria_palawanensis.jpg",
+   "sources": [
+    "03 SNAKES OF PALAWAN_ PDF (SAKA)"
+   ],
+   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome."
+  },
+  {
+   "id": "calamaria_virgulata",
+   "title": "Dwarf Reed Snake",
+   "scientificName": "Calamaria virgulata",
+   "group": "non_venomous",
+   "description": [
+    "Small burrowing snake with a pale collar pattern",
+    "Harmless"
+   ],
+   "size": "About 20–30 cm",
+   "habitat": "Soil, leaf litter",
+   "range": "Palawan (SAKA PDF)",
+   "photo": "sp-calamaria_virgulata.jpg",
+   "sources": [
+    "03 SNAKES OF PALAWAN_ PDF (SAKA)"
+   ],
+   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome."
+  },
+  {
+   "id": "coelognathus_philippinus",
+   "title": "Philippine Rat Snake",
+   "scientificName": "Coelognathus philippinus",
+   "group": "non_venomous",
+   "description": [
+    "Fast, alert snake, yellowish-brown with dark head streaks",
+    "Excellent rodent controller — good neighbor"
+   ],
+   "size": "Up to about 2 m",
+   "habitat": "Farms, fields, forest edges",
+   "range": "Philippines incl. Palawan",
+   "photo": "sp-coelognathus_philippinus.jpg",
+   "sources": [
+    "03 SNAKES OF PALAWAN_ PDF (SAKA)"
+   ],
+   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome."
+  },
+  {
+   "id": "dendrelaphis_caudolineatus",
+   "title": "Striped Bronzeback",
+   "scientificName": "Dendrelaphis caudolineatus caudolineatus",
+   "group": "non_venomous",
+   "description": [
+    "Slender bronze-and-black striped tree snake",
+    "Extremely fast; hunts lizards in daylight"
+   ],
+   "size": "Up to about 1 m",
+   "habitat": "Trees, bushes, gardens",
+   "range": "Palawan (SAKA PDF)",
+   "photo": "sp-dendrelaphis_caudolineatus.jpg",
+   "sources": [
+    "03 SNAKES OF PALAWAN_ PDF (SAKA)"
+   ],
+   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome."
+  },
+  {
+   "id": "dendrelaphis_levitoni",
+   "title": "Leviton's Bronzeback",
+   "scientificName": "Dendrelaphis levitoni (VERIFY)",
+   "group": "non_venomous",
+   "description": [
+    "Slender green-bronze tree snake",
+    "Harmless; hunts in daylight"
+   ],
+   "size": "Up to about 1 m",
+   "habitat": "Trees, forest edge",
+   "range": "Philippines incl. Palawan (SAKA PDF)",
+   "photo": "sp-dendrelaphis_levitoni.jpg",
+   "sources": [
+    "03 SNAKES OF PALAWAN_ PDF (SAKA)"
+   ],
+   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome."
+  },
+  {
+   "id": "dendrelaphis_marenae",
+   "title": "Bronzeback Tree Snake",
+   "scientificName": "Dendrelaphis marenae (per SAKA PDF — VERIFY ID)",
+   "group": "non_venomous",
+   "description": [
+    "Slender bronze tree snake",
+    "Harmless"
+   ],
+   "size": "Up to about 1 m",
+   "habitat": "Trees, forest edge",
+   "range": "Palawan (SAKA PDF)",
+   "photo": "sp-dendrelaphis_marenae.jpg",
+   "sources": [
+    "03 SNAKES OF PALAWAN_ PDF (SAKA)"
+   ],
+   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome."
+  },
+  {
+   "id": "dendrelaphis_philippinensis",
+   "title": "Philippine Bronzeback",
+   "scientificName": "Dendrelaphis philippinensis",
+   "group": "non_venomous",
+   "description": [
+    "Slender bronze tree snake with a pale underside",
+    "Harmless; extremely fast"
+   ],
+   "size": "Up to about 1.2 m",
+   "habitat": "Trees, gardens, forest edge",
+   "range": "Philippines incl. Palawan",
+   "photo": "sp-dendrelaphis_philippinensis.jpg",
+   "sources": [
+    "03 SNAKES OF PALAWAN_ PDF (SAKA)"
+   ],
+   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome."
+  },
+  {
+   "id": "lycodon_sealei",
+   "title": "Seale's Wolf Snake",
+   "scientificName": "Lycodon sealei",
+   "group": "non_venomous",
+   "description": [
+    "Small dark snake with pale bands",
+    "Harmless; often enters houses hunting geckos"
+   ],
+   "size": "About 40–60 cm",
+   "habitat": "Houses, gardens, forest floor",
+   "range": "Palawan (SAKA PDF)",
+   "photo": "sp-lycodon_sealei.jpg",
+   "sources": [
+    "03 SNAKES OF PALAWAN_ PDF (SAKA)"
+   ],
+   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome."
+  },
+  {
+   "id": "dryocalamus_philippinus",
+   "title": "Philippine Barred Wolf Snake",
+   "scientificName": "Dryocalamus philippinus",
+   "group": "non_venomous",
+   "description": [
+    "Slender black-and-white banded snake",
+    "Harmless"
+   ],
+   "size": "About 40–60 cm",
+   "habitat": "Forest floor, gardens",
+   "range": "Philippines incl. Palawan",
+   "photo": "sp-dryocalamus_philippinus.jpg",
+   "sources": [
+    "03 SNAKES OF PALAWAN_ PDF (SAKA)"
+   ],
+   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome."
+  },
+  {
+   "id": "lycodon_capucinus",
+   "title": "Common Wolf Snake",
+   "scientificName": "Lycodon capucinus",
+   "group": "non_venomous",
+   "description": [
+    "Brown snake with pale speckles; slightly flattened head",
+    "Harmless; the most common house snake in the Philippines"
+   ],
+   "size": "About 50–70 cm",
+   "habitat": "Houses, gardens, plantations",
+   "range": "Philippines incl. Palawan",
+   "fastFact": "Often mistaken for a venomous snake and killed — it's one of the most beneficial house snakes around.",
+   "photo": "sp-lycodon_capucinus.jpg",
+   "sources": [
+    "03 SNAKES OF PALAWAN_ PDF (SAKA)"
+   ],
+   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome."
+  },
+  {
+   "id": "gonyosoma_oxycephalum",
+   "title": "Red-tailed Green Rat Snake",
+   "scientificName": "Gonyosoma oxycephalum",
+   "group": "non_venomous",
+   "description": [
+    "Brilliant green with a red tail and a dark eye-stripe",
+    "Beautiful arboreal snake; may bite if handled"
+   ],
+   "size": "Up to about 2 m",
+   "habitat": "Trees, forest, plantations",
+   "range": "Palawan and wider Southeast Asia",
+   "photo": "sp-gonyosoma_oxycephalum.jpg",
+   "sources": [
+    "03 SNAKES OF PALAWAN_ PDF (SAKA)"
+   ],
+   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome."
+  },
+  {
+   "id": "indotyphlops_braminus",
+   "title": "Brahminy Blind Snake",
+   "scientificName": "Indotyphlops braminus",
+   "group": "non_venomous",
+   "alsoKnownAs": [
+    "Flowerpot snake"
+   ],
+   "description": [
+    "Tiny shiny black 'worm' snake with tiny eyes",
+    "Often found in potted plants; all individuals are female"
+   ],
+   "size": "About 10–15 cm",
+   "habitat": "Soil, potting soil, gardens",
+   "range": "Worldwide tropics incl. Palawan",
+   "photo": "sp-indotyphlops_braminus.jpg",
+   "sources": [
+    "03 SNAKES OF PALAWAN_ PDF (SAKA)"
+   ],
+   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome."
+  },
+  {
+   "id": "oligodon_notospilus",
+   "title": "Kukri Snake",
+   "scientificName": "Oligodon notospilus",
+   "group": "non_venomous",
+   "description": [
+    "Small brown snake with dark saddles; named for blade-like rear teeth",
+    "Harmless to humans; eats lizard eggs"
+   ],
+   "size": "About 30–45 cm",
+   "habitat": "Forest floor, leaf litter",
+   "range": "Philippines incl. Palawan (SAKA PDF)",
+   "photo": "sp-oligodon_notospilus.jpg",
+   "sources": [
+    "03 SNAKES OF PALAWAN_ PDF (SAKA)"
+   ],
+   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome."
+  },
+  {
+   "id": "oligodon_perkinsi",
+   "title": "Perkins' Kukri Snake",
+   "scientificName": "Oligodon perkinsi",
+   "group": "non_venomous",
+   "description": [
+    "Small kukri snake with banding",
+    "Harmless"
+   ],
+   "size": "About 30–45 cm",
+   "habitat": "Forest floor, leaf litter",
+   "range": "Palawan (SAKA PDF)",
+   "photo": "sp-oligodon_perkinsi.jpg",
+   "sources": [
+    "03 SNAKES OF PALAWAN_ PDF (SAKA)"
+   ],
+   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome."
+  },
+  {
+   "id": "ptyas_carinata",
+   "title": "Giant Rat Snake",
+   "scientificName": "Ptyas carinata",
+   "group": "non_venomous",
+   "alsoKnownAs": [
+    "Oriental rat snake"
+   ],
+   "description": [
+    "Very large olive-brown snake with keeled scales",
+    "Non-venomous but may stand tall and strike if cornered — impressive, harmless"
+   ],
+   "size": "Up to about 3 m",
+   "habitat": "Farms, fields, forest edges",
+   "range": "Palawan and wider Southeast Asia",
+   "photo": "sp-ptyas_carinata.jpg",
+   "sources": [
+    "03 SNAKES OF PALAWAN_ PDF (SAKA)"
+   ],
+   "photoCredit": "Photo by a friend of -=pagong=- via Facebook — used with the owner's permission."
+  },
+  {
+   "id": "malayopython_reticulatus",
+   "title": "Reticulated Python",
+   "scientificName": "Malayopython reticulatus",
+   "group": "non_venomous",
+   "description": [
+    "The world's longest snake; net-like brown-olive pattern",
+    "Constrictor; non-venomous but powerful — keep distance and call for help"
+   ],
+   "size": "Commonly 3–6 m; record over 8 m",
+   "habitat": "Forest, farmland, near water; sometimes around houses and livestock",
+   "range": "Palawan and wider Southeast Asia",
+   "fastFact": "Non-venomous, but large individuals require trained responders to relocate — call 911 or the local wildlife office.",
+   "photo": "sp-malayopython_reticulatus.jpg",
+   "sources": [
+    "03 SNAKES OF PALAWAN_ PDF (SAKA)"
+   ],
+   "photoCredit": "Internet source (compiled in the SAKA PDF) — original photographer unknown; a verified replacement photo is welcome."
+  }
+ ]
 }

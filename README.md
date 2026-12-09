@@ -73,3 +73,13 @@ data DOH currently lacks for Palawan. Reports are stored **on the device only** 
 until the user taps **Share** (Web Share → email/cloud/Messenger as JSON) or **Download**
 (JSON / CSV). Photos are downscaled to ≤1024px JPEG. Nothing is uploaded automatically.
 Wire to a Google Form / PhiTonS endpoint later — the export schema (`exportVersion: 1`) is ready.
+
+## 📷 Updating a species photo
+
+Photos live at the root as `sp-<species-id>.jpg` (e.g. `sp-naja_miolepis.jpg`) and are credited
+per species in `palawan_snakes.json` (`photo` + `photoCredit` fields). To replace one:
+1. Add/replace the file on github.com (✏️ Add file → Upload), keeping the exact filename.
+2. Edit that species' `photoCredit` in `palawan_snakes.json` (photographer + permission).
+3. To hide a wrong photo: set `"photo": null` — the app then shows "Photo needed".
+Users can also tap **"📷 Submit a photo"** on any species card: it opens the Sighting form
+pre-filled with that species (photo + GPS + contact), so contributions arrive with provenance.

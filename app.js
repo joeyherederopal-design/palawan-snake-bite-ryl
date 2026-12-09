@@ -65,6 +65,7 @@ function renderSnakes(filter = '') {
     return `
     <div class="snake-card">
       <div class="snake-head">
+        ${s.photo ? `<img class="snake-thumb" src="${s.photo}" alt="${esc(s.title)}" loading="lazy" onerror="this.remove()" />` : ''}
         <div>
           <div class="snake-title">${esc(s.title)}</div>
           <div class="snake-sci">${esc(s.scientificName)}${s.formerNames ? ` <span style="font-style:normal">(formerly ${esc(s.formerNames)})</span>` : ''}</div>
@@ -72,6 +73,9 @@ function renderSnakes(filter = '') {
         ${badge}
       </div>
       <div class="snake-body">
+        ${s.photo ? `<figure class="snake-photo"><img src="${s.photo}" alt="${esc(s.title)} — identification reference photo" loading="lazy" onerror="this.remove()" /><figcaption>Reference photo — compare key features before reporting an ID. ${esc(s.photoCredit || '')}</figcaption></figure>`
+        : `<div class="photo-needed" style="border:2px dashed #C8B896;border-radius:12px;padding:16px;text-align:center;margin-bottom:12px"><strong>📷 Photo needed</strong><p class="muted tiny" style="margin:6px 0 0">${esc(s.photoCredit || 'No verified ID photo for this species yet.')}</p></div>`}
+        <button class="chip" data-photo-for="${esc(s.id)}" style="margin-bottom:12px">📷 ${s.photo ? 'Submit a better photo' : 'Submit a photo'}</button>
         ${s.alsoKnownAs ? `<dl><dt>Also known as</dt><dd>${esc(s.alsoKnownAs)}</dd></dl>` : ''}
         <dl><dt>Description</dt><dd>${esc(s.description)}</dd></dl>
         ${s.size ? `<dl><dt>Size</dt><dd>${esc(s.size)}</dd></dl>` : ''}
@@ -84,6 +88,16 @@ function renderSnakes(filter = '') {
   }).join('') || '<p class="muted">No snakes match that search.</p>';
   document.querySelectorAll('.snake-head').forEach(h =>
     h.addEventListener('click', () => h.parentElement.classList.toggle('open')));
+  document.querySelectorAll('[data-photo-for]').forEach(b =>
+    b.addEventListener('click', () => {
+      const s = snakes.find(x => x.id === b.dataset.photoFor);
+      if (typeof fillSelects === 'function') fillSelects();
+      go('report-sighting');
+      const sel = document.querySelector('#sight-species');
+      if (sel && s) sel.value = s.title;
+      const notes = document.querySelector('#sight-notes');
+      if (notes && s && !notes.value) notes.value = `Photo contribution for: ${s.title} (${s.scientificName}) — `;
+    }));
 }
 
 /* ---------------- Emergency Directory ---------------- */

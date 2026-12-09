@@ -288,6 +288,15 @@ body {
 }
 .map-call { color: var(--danger); font-weight: 700; text-decoration: none; }
 
+/* ---------- Species identification photos ---------- */
+.snake-head .snake-thumb {
+  width: 52px; height: 52px; border-radius: 10px; object-fit: cover;
+  flex-shrink: 0; border: 1px solid #e2ddd2; background: var(--amber-bg);
+}
+.snake-photo { margin: 0 0 12px; }
+.snake-photo img { width: 100%; border-radius: 12px; border: 1px solid #e2ddd2; }
+.snake-photo figcaption { font-size: 10.5px; color: var(--muted); margin-top: 5px; line-height: 1.45; }
+
 /* ---------- Field report forms ---------- */
 .report-form h3 {
   margin: 18px 0 8px; font-size: 13px; letter-spacing: .3px;
