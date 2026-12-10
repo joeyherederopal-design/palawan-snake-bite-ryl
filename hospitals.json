@@ -1,5 +1,5 @@
 {
- "reviewStatus": "Coordinates: user map list 2026-12-09 (DMS converted) cross-checked against OpenStreetMap; facility identities from DOH MIMAROPA regulated-facility lists (2020-21), Pacific Cross provider list (2025), official FB. Rizal District row has a 19 km OSM/user conflict — verify before release. antivenom_stock 'none' province-wide as of 2026-12.",
+ "reviewStatus": "Coordinates: user map list 2026-12-09 (DMS converted) cross-checked against OpenStreetMap; facility identities from DOH MIMAROPA regulated-facility lists (2020-21), Pacific Cross provider list (2025), official FB. Rizal District row has a 19 km OSM/user conflict — verify before release. antivenom: per PhiTonS (2026-12) only Rio Tuba Medical Facility (RTN Foundation Hospital, Bataraza) stores antivenom — Luzon cobra type (N. philippinensis) ONLY, not effective vs Palawan's spitting cobra, vipers, or king cobra.",
  "schema": {
   "id": "int",
   "name": "string",
@@ -477,9 +477,9 @@
    "level": "secondary",
    "icu": "unknown",
    "ventilator": "unknown",
-   "antivenom_stock": "none",
+   "antivenom_stock": "Luzon cobra only (per PhiTonS 2026-12) — NOT effective vs N. sumatrana, vipers, O. bungarus",
    "verified": false,
-   "notes": "DOH MIMAROPA list. Phones on file (048) 433-2652 / 0917-575-0134 — long-mystery 'Rio Tuba numbers' now attributed here. Coords to verify"
+   "notes": "DOH MIMAROPA list. Phones on file (048) 433-2652 / 0917-575-0134 — long-mystery 'Rio Tuba numbers' now attributed here. Coords to verify; PhiTonS (2026-12) reports antivenom is stored here — for Luzon Cobra (N. philippinensis) bites only; confirm stock with facility (verify=false)"
   }
  ]
 }
